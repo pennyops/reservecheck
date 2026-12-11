@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """reservecheck.py: quantum/key-exposure check for a list of public Bitcoin reserve addresses.
 Usage: python3 -I reservecheck.py ADDRS.txt [TITLE] > report.md
-ADDRS.txt: one address per line (# comments ok). Read-only public data from mempool.space.
+ADDRS.txt: one address per line (# comments ok). Add the word 'signed' after an address whose owner published a message signature (proof of reserves): that also makes the key public. Read-only public data from mempool.space.
 Per address: balance, whether the spending key/script is revealed on chain (any spend),
 the keys inside revealed multisig scripts, change-to-self rate (spends that pay back to the same address).
 Summary: BTC behind revealed keys, BTC behind hidden keys, keys shared across addresses (one quorum = one target)."""
@@ -64,11 +64,15 @@ def check(addr):
 def main():
     lines = [l.split('#')[0].strip() for l in open(sys.argv[1])]
     addrs = [l.split()[0] for l in lines if l]
+    signed = {l.split()[0] for l in lines if l and 'signed' in l.split()[1:]}  # PoR message signature published -> key public
     title = sys.argv[2] if len(sys.argv) > 2 else 'Reserve'
     rows = []
     for i, ad in enumerate(addrs):
         t0 = time.time()
-        try: rows.append(check(ad)); print(f'{i+1}/{len(addrs)} {ad} {time.time()-t0:.1f}s', file=sys.stderr)
+        try:
+            rows.append(check(ad))
+            if ad in signed and not rows[-1]['revealed']: rows[-1]['revealed'] = True; rows[-1]['script'] = 'key public via signed message (PoR)'
+            print(f'{i+1}/{len(addrs)} {ad} {time.time()-t0:.1f}s', file=sys.stderr)
         except Exception as e: print(f'<!-- {ad} failed: {e} -->')
         time.sleep(0.4)
     tot = sum(r['btc'] for r in rows); rev = sum(r['btc'] for r in rows if r['revealed'])
@@ -80,7 +84,7 @@ def main():
     print(f'# Key-exposure check: {title}\n')
     print(f'Checked {len(rows)} addresses, {time.strftime("%Y-%m-%d %H:%MZ", time.gmtime())}, public chain data (blockstream.info / mempool.space).\n')
     print(f'- Total balance: {tot:,.2f} BTC')
-    print(f'- Behind revealed keys/scripts (address has spent before, or taproot): {rev:,.2f} BTC ({100*rev/max(tot,1e-9):.1f}%)')
+    print(f'- Behind revealed keys/scripts (spent before, taproot, or signed PoR message): {rev:,.2f} BTC ({100*rev/max(tot,1e-9):.1f}%)')
     print(f'- Behind hidden keys (never spent): {tot-rev:,.2f} BTC')
     print(f'- Change-to-self: {cself}/{sp} recent spends pay change back to the address they spent from')
     print(f'- Distinct public keys seen: {len(keymap)}; keys reused across 2+ addresses: {len(shared)}\n')
