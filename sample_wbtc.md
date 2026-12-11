@@ -1,23 +1,23 @@
 # Key-exposure check: WBTC (BitGo published custody addresses with balance)
 
-Checked 99 addresses, 2026-12-11 06:25Z, public chain data (blockstream.info / mempool.space).
+Checked 99 addresses, 2026-12-11 06:28Z, public chain data (blockstream.info / mempool.space).
 
 - Total balance: 117,495.75 BTC
 - Behind revealed keys/scripts (address has spent before, or taproot): 115,452.98 BTC (98.3%)
 - Behind hidden keys (never spent): 2,042.76 BTC
-- Change-to-self: 143/240 recent spends pay change back to the address they spent from
-- Distinct public keys seen: 98; keys reused across 2+ addresses: 2
+- Change-to-self: 143/241 recent spends pay change back to the address they spent from
+- Distinct public keys seen: 99; keys reused across 2+ addresses: 2
 
 ## Shared keys (one key break hits every address listed)
 
-- 03c7c11c93..: 93 addresses, 112,439.96 BTC
-- 03a6f3371f..: 93 addresses, 112,439.96 BTC
+- 03c7c11c93..: 94 addresses, 115,452.98 BTC
+- 03a6f3371f..: 94 addresses, 115,452.98 BTC
 
 ## Per address
 
 | address | BTC | spends | revealed | script | change-to-self |
 |---|---:|---:|---|---|---|
-| 3PRCCQMdWwjEKy89iVdL8LouknsgygwWpL | 3,013.0204 | 1 | yes |  | 0/0 |
+| 3PRCCQMdWwjEKy89iVdL8LouknsgygwWpL | 3,013.0204 | 1 | yes | 2-of-3 multisig | 0/1 |
 | 3NfBFZRgKfHVJy7rSTutZyGpa5M2GpRdwu | 2,620.7139 | 1 | yes | 2-of-3 multisig | 0/1 |
 | 3EmKqHZhXic3TymhuY8NLS7Bdk91erm4V7 | 2,402.0939 | 1 | yes | 2-of-3 multisig | 0/1 |
 | 3QdyHj1i4y5CywEFWJ5PwoqGzDxGyJGPeb | 2,401.8181 | 1 | yes | 2-of-3 multisig | 0/1 |
