@@ -37,12 +37,18 @@ def check(addr):
         for _ in range(8):  # page back (25/page) until a spend shows the script
             if has_spend(txs + older) or len(page) < 25: break
             page = get(f'/address/{addr}/txs/chain/{page[-1]["txid"]}'); older += page
-        if len(txs) < 25 and not older:  # full history known: BTC that arrived AFTER the key was first revealed
+        full = txs + older
+        if a.get('chain_stats', {}).get('tx_count', 0) <= 200:  # small history: page to the start
+            pg = full
+            while len(pg) >= 25 and len(full) < 220:
+                pg = get(f'/address/{addr}/txs/chain/{full[-1]["txid"]}'); full += pg
+        if len(full) >= a['chain_stats'].get('tx_count', 0):  # full history known: BTC that arrived AFTER the key was first revealed
             hts = lambda t: t['status'].get('block_height') or 10**9
-            sp_h = [hts(t) for t in txs if any((v.get('prevout') or {}).get('scriptpubkey_address') == addr for v in t['vin'])]
+            txs_all = {t['txid']: t for t in full}.values()
+            sp_h = [hts(t) for t in txs_all if any((v.get('prevout') or {}).get('scriptpubkey_address') == addr for v in t['vin'])]
             if sp_h:
                 first = min(sp_h)
-                r['after_reveal'] = sum(o['value'] for t in txs if hts(t) > first for o in t['vout']
+                r['after_reveal'] = sum(o['value'] for t in txs_all if hts(t) > first for o in t['vout']
                                         if o.get('scriptpubkey_address') == addr) / 1e8
                 r['first_spend_h'] = first
         for t in txs + older:
@@ -96,9 +102,9 @@ def main():
     print(f'- Behind hidden keys (never spent): {tot-rev:,.2f} BTC')
     print(f'- Change-to-self: {cself}/{sp} recent spends pay change back to the address they spent from')
     print(f'- Distinct public keys seen: {len(keymap)}; keys reused across 2+ addresses: {len(shared)}\n')
-    late = [r for r in rows if r.get('after_reveal', 0) >= max(1.0, 0.5 * r['btc']) and r['btc'] > 0]
+    late = [r for r in rows if r['spends'] <= 3 and r['btc'] >= 1 and r.get('after_reveal', 0) >= 0.5 * r['btc']]  # few spends = test-like reveal, then funded
     if late:
-        print('## Funded after the key was revealed (e.g. a test spend before the big deposit)\n')
+        print('## Funded after a test spend revealed the key (<=3 spends, most of the balance arrived later)\n')
         for r in sorted(late, key=lambda r: -r['btc']):
             print(f"- {r['addr']}: first spend at block {r['first_spend_h']:,}, then {r['after_reveal']:,.2f} BTC arrived; balance {r['btc']:,.2f} BTC. "
                   'Prove control on a sibling address and fund one that has never spent.')
