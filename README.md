@@ -18,9 +18,10 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 
 | Holder | Checked | BTC checked | At revealed keys | Note |
 |---|---|---:|---:|---|
-| Binance (Dec 6 migration) | Dec 11 2026 | 255,017 | 0% | covers only the 34xp4v.. part: that old cold wallet was drained to 6 fresh addresses (press reports 340,525 BTC moved into 8 new addresses in total) |
+| Binance (Sept 1 PoR file + migration destinations) | Dec 11 2026 | 535,059 | 37.4% | Dec 6 migration moved 255k BTC to fresh addresses, but on Dec 11 the old 3M219.. wallet sent 105,902 BTC to single-key bc1qa3zz.., whose key a 0.01 BTC test round trip had revealed 37 blocks earlier (without it: ~18%); 80,000 BTC went to a fresh address ([output](sample_binance_full.md)) |
+| Bybit (May 27 2026 PoR report wallets) | Dec 11 2026 | 34,838 | 100% | all 20 checked wallets single-key and spent from; 2 cold wallets took a 0.001 BTC test spend (block 927,430) and then built up 9,000 and 8,900 BTC on the revealed keys ([output](sample_bybit.md)) |
 | Upbit (labeled cold wallet 1Ay8vMC7..) | Dec 11 2026 | 187,449 | 0.8% | on Dec 10 the single-key wallet (3,771 spends) was drained into 11 never-spent vaults, now 186,000 BTC; 1,449 BTC sit at one revealed address ([output](sample_upbit.md)) |
-| WBTC (BitGo) | Dec 11 2026 | 117,496 | 98.3% | 94 vaults share one 2-key quorum |
+| WBTC (BitGo) | Dec 11 2026 | 117,496 | 98.3% | 94 vaults share one 2-key quorum; 70 vaults (99,628 BTC) were funded only after a small test spend had revealed their keys ([output](sample_wbtc.md)) |
 | Tether (labeled reserve address) | Dec 11 2026 | 96,932 | 100% | one 3-of-5 script, 204 spends; Oct 22 2026 consolidation paid back to the same script ([output](sample_tether.md)) |
 | OKX PoR (legacy) | Nov 1 2026 file | 72,101 | 100% | keys revealed by signed PoR messages |
 | Twenty One | Dec 11 2026 | 44,034 | 0.2% | the ~88 BTC it said on Dec 3 was being moved had not moved yet |
