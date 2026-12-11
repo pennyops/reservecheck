@@ -15,8 +15,8 @@ No dependencies besides Python 3 and curl. It reads public chain data from block
 ## Sample: WBTC (BitGo published custody list, 99 addresses with balance, Dec 11 2026)
 
 - Total 117,495.75 BTC; 115,452.98 BTC (98.3%) behind revealed scripts
-- 93 vaults holding 112,439.96 BTC share the same 2 public keys (03c7c11c.., 03a6f337..) out of their 2-of-3 scripts
-- 143 of 240 recent spends returned change to the spent address
+- All 94 revealed vaults (115,452.98 BTC) share the same 2 public keys (03c7c11c.., 03a6f337..) out of their 2-of-3 scripts
+- 143 of 241 recent spends returned change to the spent address
 
 Full output: [sample_wbtc.md](sample_wbtc.md)
 
