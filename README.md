@@ -28,6 +28,10 @@ Most of these never spent, so they look safe by the spend test. But OKX publishe
 
 The contrast case: 7,861.37 BTC, 0% behind revealed keys. Coins are kept in never-spent addresses and moved on, so nothing sits behind a public key. Full output: [sample_elsv.md](sample_elsv.md)
 
+## Sample: River proof of reserves (21 addresses, list dated Dec 5 2026)
+
+River says it avoids exposing public keys for reserve addresses. Check: 33,384.32 BTC total, 32,851.62 BTC (98.4%) behind never-spent addresses. The exposed 532.70 BTC (1.6%) sit in two busy single-key wallets (4,813 and 163,929 spends, change always returns to the same address) and one 3-of-3 multisig with 5 spends. So the claim holds for cold storage; the operational wallets are exposed, as wallets that spend every day will be unless change goes to fresh addresses. Full output: [sample_river.md](sample_river.md)
+
 ## Why it matters
 
 A key that has appeared on chain is the first thing a future quantum attacker (or any discrete-log break) can target. Coins behind never-spent hash addresses are not exposed that way. The fix needs no protocol change: sweep revealed balances to fresh addresses and never send change back to a spent address.
