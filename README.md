@@ -28,6 +28,7 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 | River | Dec 11 2026 | 33,384 | 1.6% | cold storage hidden; 2 hot wallets send change to themselves |
 | Deribit (DefiLlama's list from its PoR post) | Dec 11 2026 | 43,407 | 100% | one single-key P2WPKH wallet, bc1qws342r.., holds 41,677 BTC after 379 spends and sends change back to itself (11/11) ([output](sample_deribit.md)) |
 | HTX (Nov 1 2026 PoR address file) | Dec 11 2026 | 7,894 | 100% | all 7 native BTC addresses spent from (6 single-key P2PKH + one 2-of-3); main cold wallet 143gLv.. 5,960 BTC, 390 spends, change back to itself 17/17. Over half of HTX's stated 19,712 BTC reserve is BTC-TRC20 (a token on Tron), not native BTC ([output](sample_htx.md)) |
+| BTC on Tron (BTC-TRC20) collateral (list Tron/HTX gave DefiLlama, Oct 2024) | Dec 11 2026 | 2,333 | 100% | all on one P2PKH key, 1NBX1UZE.., 46 spends, change back to itself 16/16; HTX alone counts 10,366 BTC-TRC20 as BTC reserve ([output](sample_tronbtc.md)) |
 | El Salvador | Dec 11 2026 | 7,861 | 0% | accumulate-and-roll to fresh addresses |
 
 Want a holder added, or a re-check? Open an issue.
