@@ -32,7 +32,12 @@ def check(addr):
         pass
     if r['revealed']:
         txs = get(f'/address/{addr}/txs')  # newest 25 (mempool+chain)
-        for t in txs:
+        def has_spend(tt): return any((v.get('prevout') or {}).get('scriptpubkey_address') == addr for t in tt for v in t['vin'])
+        page, older = txs, []
+        for _ in range(8):  # page back (25/page) until a spend shows the script
+            if has_spend(txs + older) or len(page) < 25: break
+            page = get(f'/address/{addr}/txs/chain/{page[-1]["txid"]}'); older += page
+        for t in txs + older:
             ins = [v for v in t['vin'] if (v.get('prevout') or {}).get('scriptpubkey_address') == addr]
             if not ins: continue
             r['spend_txs'] += 1
