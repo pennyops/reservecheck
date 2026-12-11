@@ -24,6 +24,10 @@ Full output: [sample_wbtc.md](sample_wbtc.md)
 
 Most of these never spent, so they look safe by the spend test. But OKX publishes a signed message for each address, and a signature reveals the public key just like a spend does. Mark such addresses with `signed` in the input file. Result: 72,101 BTC, 100% behind public keys. Full output: [sample_okx.md](sample_okx.md)
 
+## Sample: El Salvador national reserve (20 addresses, Dec 11 2026)
+
+The contrast case: 7,861.37 BTC, 0% behind revealed keys. Coins are kept in never-spent addresses and moved on, so nothing sits behind a public key. Full output: [sample_elsv.md](sample_elsv.md)
+
 ## Why it matters
 
 A key that has appeared on chain is the first thing a future quantum attacker (or any discrete-log break) can target. Coins behind never-spent hash addresses are not exposed that way. The fix needs no protocol change: sweep revealed balances to fresh addresses and never send change back to a spent address.
