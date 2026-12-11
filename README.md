@@ -21,6 +21,7 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 | Binance (Dec 6 migration) | Dec 11 2026 | 255,017 | 0% | old cold wallet 34xp4v.. drained to 6 fresh addresses |
 | WBTC (BitGo) | Dec 11 2026 | 117,496 | 98.3% | 94 vaults share one 2-key quorum |
 | OKX PoR (legacy) | Nov 1 2026 file | 72,101 | 100% | keys revealed by signed PoR messages |
+| Tether (labeled reserve address) | Dec 11 2026 | 96,932 | 100% | one 3-of-5 script, 204 spends; Oct 22 2026 consolidation paid back to the same script ([output](sample_tether.md)) |
 | Twenty One | Dec 11 2026 | 44,034 | 0.2% | the ~88 BTC it said on Dec 3 was being moved had not moved yet |
 | River | Dec 11 2026 | 33,384 | 1.6% | cold storage hidden; 2 hot wallets send change to themselves |
 | El Salvador | Dec 11 2026 | 7,861 | 0% | accumulate-and-roll to fresh addresses |
