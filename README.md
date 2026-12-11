@@ -12,6 +12,21 @@ No dependencies besides Python 3 and curl. It reads public chain data from block
 - Keys shared across addresses. If 90 multisig vaults all contain the same 2 keys, that's one target, not 90. Counting addresses one by one hides this.
 - Change-to-self: spends that send the change back to the address they came from. This keeps the remaining balance behind a key that is already public.
 
+## Tracker: published reserves vs the chain
+
+Re-checked as lists and claims change. BTC at revealed keys = balance at addresses whose public key or script is already on chain.
+
+| Holder | Checked | BTC checked | At revealed keys | Note |
+|---|---|---:|---:|---|
+| Binance (Dec 6 migration) | Dec 11 2026 | 255,017 | 0% | old cold wallet 34xp4v.. drained to 6 fresh addresses |
+| WBTC (BitGo) | Dec 11 2026 | 117,496 | 98.3% | 94 vaults share one 2-key quorum |
+| OKX PoR (legacy) | Nov 1 2026 file | 72,101 | 100% | keys revealed by signed PoR messages |
+| Twenty One | Dec 11 2026 | 44,034 | 0.2% | the ~88 BTC it said on Dec 3 was being moved had not moved yet |
+| River | Dec 11 2026 | 33,384 | 1.6% | cold storage hidden; 2 hot wallets send change to themselves |
+| El Salvador | Dec 11 2026 | 7,861 | 0% | accumulate-and-roll to fresh addresses |
+
+Want a holder added, or a re-check? Open an issue.
+
 ## Sample: WBTC (BitGo published custody list, 99 addresses with balance, Dec 11 2026)
 
 - Total 117,495.75 BTC; 115,452.98 BTC (98.3%) behind revealed scripts
