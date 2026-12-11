@@ -33,6 +33,7 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 | Bitget (DefiLlama's list) | Dec 11 2026 | 26,317 | 100% | 3-of-5 multisig vaults; 390 of 411 recent spends pay change back to the same address; 20 keys reused across addresses; 2 vaults (~6,000 BTC) funded after a test spend ([output](sample_bitget.md)) |
 | HTX (Nov 1 2026 PoR address file) | Dec 11 2026 | 7,894 | 100% | all 7 native BTC addresses spent from (6 single-key P2PKH + one 2-of-3); main cold wallet 143gLv.. 5,960 BTC, 390 spends, change back to itself 17/17. Over half of HTX's stated 19,712 BTC reserve is BTC-TRC20 (a token on Tron), not native BTC ([output](sample_htx.md)) |
 | BTC on Tron (BTC-TRC20) collateral (list Tron/HTX gave DefiLlama, Oct 2024) | Dec 11 2026 | 2,333 | 100% | all on one P2PKH key, 1NBX1UZE.., 46 spends, change back to itself 16/16; HTX alone counts 10,366 BTC-TRC20 as BTC reserve ([output](sample_tronbtc.md)) |
+| kBTC (Kraken wrapped BTC, DefiLlama's list) | Dec 11 2026 | 12,427 | 0% | both backing addresses have never spent: the contrast to the exchange hot-cold wallets above ([output](sample_krakenbtc.md)) |
 | El Salvador | Dec 11 2026 | 7,861 | 0% | accumulate-and-roll to fresh addresses |
 
 Want a holder added, or a re-check? Open an issue.
