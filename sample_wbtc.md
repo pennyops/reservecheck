@@ -1,17 +1,90 @@
 # Key-exposure check: WBTC (BitGo published custody addresses with balance)
 
-Checked 99 addresses, 2026-12-11 06:28Z, public chain data (blockstream.info / mempool.space).
+Checked 99 addresses, 2026-12-11 18:33Z, public chain data (blockstream.info / mempool.space).
 
-- Total balance: 117,495.75 BTC
-- Behind revealed keys/scripts (address has spent before, or taproot): 115,452.98 BTC (98.3%)
+- Total balance: 117,495.73 BTC
+- Behind revealed keys/scripts (spent before, taproot, or signed PoR message): 115,452.97 BTC (98.3%)
 - Behind hidden keys (never spent): 2,042.76 BTC
-- Change-to-self: 143/241 recent spends pay change back to the address they spent from
+- Change-to-self: 143/243 recent spends pay change back to the address they spent from
 - Distinct public keys seen: 99; keys reused across 2+ addresses: 2
+
+## Funded after a test spend revealed the key (<=3 spends, most of the balance arrived later)
+
+- 3PRCCQMdWwjEKy89iVdL8LouknsgygwWpL: first spend at block 851,253, then 3,013.02 BTC arrived; balance 3,013.02 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3NfBFZRgKfHVJy7rSTutZyGpa5M2GpRdwu: first spend at block 851,251, then 2,620.71 BTC arrived; balance 2,620.71 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3EmKqHZhXic3TymhuY8NLS7Bdk91erm4V7: first spend at block 851,248, then 2,402.09 BTC arrived; balance 2,402.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3QdyHj1i4y5CywEFWJ5PwoqGzDxGyJGPeb: first spend at block 851,254, then 2,401.82 BTC arrived; balance 2,401.82 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3MnCLWSq31hetgbVA1Xn1VxVVb31SPeSKa: first spend at block 851,254, then 2,401.82 BTC arrived; balance 2,401.82 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3HHLh4HSK8wj1w3YW9i4Chdnuybgadhpz1: first spend at block 851,248, then 2,401.18 BTC arrived; balance 2,401.18 BTC. Prove control on a sibling address and fund one that has never spent.
+- 31sW8NHLr9MELRdoGPWrEk6wBd1pj2uzkB: first spend at block 851,248, then 2,401.14 BTC arrived; balance 2,401.14 BTC. Prove control on a sibling address and fund one that has never spent.
+- 36jGhq48YgvjJWtEpqrc57QzXcBJQyCsS7: first spend at block 851,253, then 2,400.39 BTC arrived; balance 2,400.39 BTC. Prove control on a sibling address and fund one that has never spent.
+- 36ZsF5YgJDW25eZKS6gnZMqW4gr6wv9xp1: first spend at block 851,248, then 2,399.97 BTC arrived; balance 2,399.97 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3KWe9k7TG2j7xNw8BP9YHXBeHy1knC1xGS: first spend at block 851,254, then 2,386.23 BTC arrived; balance 2,386.23 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3ARRJS9VNVkMdiESpxq2AGfpZUQRUvdGgd: first spend at block 851,248, then 2,379.34 BTC arrived; balance 2,379.34 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3FDtvkk7hpZq5GuEJxt3Ps95vjtdDEfJ4T: first spend at block 851,248, then 2,240.73 BTC arrived; balance 2,240.73 BTC. Prove control on a sibling address and fund one that has never spent.
+- 31oMgrBjhbAr1ZZjFUFYfDT1ZYvx3Qp9qL: first spend at block 851,248, then 1,928.04 BTC arrived; balance 1,928.04 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3CDy1xZavmpd27jV6TZm5teH8U6hrdXRES: first spend at block 851,246, then 1,928.04 BTC arrived; balance 1,928.04 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3MkzCjZjodyaBXz7W8i9NTjduEdykdkd89: first spend at block 851,254, then 1,750.47 BTC arrived; balance 1,750.47 BTC. Prove control on a sibling address and fund one that has never spent.
+- 35bXvntqjj5LnEpRVqU9bLcAPtT9crggYj: first spend at block 851,246, then 1,654.36 BTC arrived; balance 1,654.36 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3PyK2LYBfYMUXsa8sMhTSHQZ8StQy3Xoz8: first spend at block 851,249, then 1,206.69 BTC arrived; balance 1,206.69 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3FVsTChmR7WYgfnU3CAmrrD3kqmaRMaJCC: first spend at block 851,251, then 1,206.69 BTC arrived; balance 1,206.69 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3573rMHLB3VABY7VaXMWhRoCBVspLGC4xV: first spend at block 851,247, then 1,206.69 BTC arrived; balance 1,206.69 BTC. Prove control on a sibling address and fund one that has never spent.
+- 35LMppVy98ofPKeUXUk79FUSkVC8yiXHUF: first spend at block 851,247, then 1,206.69 BTC arrived; balance 1,206.69 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3DhbEcm1SuJjTRxZBXxHyceYGm7GdRB2pM: first spend at block 851,247, then 1,206.69 BTC arrived; balance 1,206.69 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3MwfxJqsy943oqYhbdKiaBrFSK9xbyiAi9: first spend at block 851,247, then 1,206.69 BTC arrived; balance 1,206.69 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3Cr3vRcZD5q4XbXCVTo8sFCN9Xb7z5isth: first spend at block 851,253, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 34CyVpeNgNNEoBdEoSSH6aTjrUZDavaUtr: first spend at block 851,249, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 38EovPeRhGniW3cpYLJwptCqJkx9Y1Pg7G: first spend at block 851,253, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 39P2pJ9EmN3qmPAm1TTZPzp6T5LSsJq3eQ: first spend at block 851,251, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3AKea5UYSyMc2oRRdQYhkn57nXWMm5woDz: first spend at block 851,253, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3Agd6vor95XcHvf1MPKE69KEpNbZTKD6JF: first spend at block 851,249, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3CQBneh4TJtHGUP4QS3mfJc75NoiGgKwV3: first spend at block 851,247, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3DJNy9xMcMsNdmdipTgqME3TJCRkv7uS2g: first spend at block 851,254, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3FHRnMSaGMAaLcoHbA5EVcEuYVxTEZdTyp: first spend at block 851,251, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3HziaqLNy8PpyQFLdwr2yxCjwEjRUjN6Eg: first spend at block 851,249, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3NW5tDLFceDb1a75QkGampkuuceZ3YPMUX: first spend at block 851,247, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3P4EDeK5fxCLEQzM7iQ7n95DWgG1cXSaqG: first spend at block 851,247, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3PRHbh8ajUXv5wPD11CxFRs1hWBo8vR3zW: first spend at block 851,247, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3JvmhjuxvLVM8NQzAwwMvzWAK6zDLQ5Aor: first spend at block 851,251, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3A25qkpmhCrYGEZh39wc71u89dSXGCYSvd: first spend at block 851,247, then 1,206.64 BTC arrived; balance 1,206.64 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3BCm2gVB29QDFLWt768jjTwKoe1N1QVwSU: first spend at block 851,331, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 31x6dwHmXYHqd7YiwvJNPX8ryvDj8Cdht1: first spend at block 851,247, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 32Ver3t9feJgByfNLF8pggtNFPMf22iC3Q: first spend at block 851,247, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3CPEGQzA227hHR2jUf66MdgBJ5wPnDdaW9: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3HpHptRrwK5x9i7uULvk116QhsAnRJfJb8: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3PnoF45bZhJcPKGLf4nQzyQVAEFsxBxQQa: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 34Qg9U75RNPqAmZzF2amJ1XNGQyVek7HkQ: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 36m2gCFRpkikK6AXUQGKLabKmd8PMjwx1Z: first spend at block 851,333, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3BPbdokvatbZEFJHuVUstG9zeSDLr5RdvL: first spend at block 851,249, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3HGSCuXjnfEncUCPQ4GzNrv3BHcmLZFdeT: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3QbVP6bTSXN2tXG66MTKtHtiJ1coKXnrjP: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3MLH54DXCtmydRocRZz9pEkfTTGWribBa3: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 37kFT7mcJqgkqKbd66VbgkHSQgnys2V7hp: first spend at block 851,251, then 1,206.09 BTC arrived; balance 1,206.09 BTC. Prove control on a sibling address and fund one that has never spent.
+- 34MPipmU3suumfX7WxTUTxmLX2uVK1Np8R: first spend at block 851,251, then 1,204.57 BTC arrived; balance 1,204.57 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3BCWh8prqQDsZDi6Pmvut9HJrhii1Vk7Ak: first spend at block 851,251, then 1,204.57 BTC arrived; balance 1,204.57 BTC. Prove control on a sibling address and fund one that has never spent.
+- 32Cav9GPxma3wRprn2FtPQ7gxmCZ8ZEmzv: first spend at block 851,247, then 1,204.57 BTC arrived; balance 1,204.57 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3PxV5m54ZwMDheUyFecvRVQHJK7WG1t49V: first spend at block 851,247, then 1,204.57 BTC arrived; balance 1,204.57 BTC. Prove control on a sibling address and fund one that has never spent.
+- 31sADuWnUApAxzXJZTaEziCn9DhZVUajwK: first spend at block 851,247, then 1,203.80 BTC arrived; balance 1,203.80 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3HauLvRoUBueiiLwebk19w6rnUTYJkdwNW: first spend at block 851,251, then 1,203.80 BTC arrived; balance 1,203.80 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3NmVi1xVYZj5YXU8wcQyoUfcVRCLcYhqqQ: first spend at block 851,251, then 1,203.80 BTC arrived; balance 1,203.80 BTC. Prove control on a sibling address and fund one that has never spent.
+- 39ydxDT3H6KygeXQn8f1tYXk6BtCTrsutw: first spend at block 851,251, then 1,203.80 BTC arrived; balance 1,203.80 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3GE2pWumzKXnNMA9PFggsBwyk7NYSJvGGg: first spend at block 851,247, then 1,203.78 BTC arrived; balance 1,203.78 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3EedqW1fD4QRFmrPgkZZZvzHRzj9f4xVSX: first spend at block 851,249, then 1,203.78 BTC arrived; balance 1,203.78 BTC. Prove control on a sibling address and fund one that has never spent.
+- 35dn2Sfsi9qmqZke8SfSVcaggED9uJYQhn: first spend at block 851,253, then 1,202.98 BTC arrived; balance 1,202.98 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3Kx4doXvL4UhDrKJqn8FoS5wVU3VeS9ebM: first spend at block 851,253, then 1,202.98 BTC arrived; balance 1,202.98 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3PkGNCt85M3aNQkBqiT5Psgmz8FjNujEKK: first spend at block 851,247, then 1,202.98 BTC arrived; balance 1,202.98 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3Jj1juATP11jHfBvRiu3BbzdJCNeRskqzJ: first spend at block 851,251, then 1,202.98 BTC arrived; balance 1,202.98 BTC. Prove control on a sibling address and fund one that has never spent.
+- 36U3VfLRN9kbQQXRGwP5SGUYebSB3MqVnp: first spend at block 851,248, then 1,201.17 BTC arrived; balance 1,201.17 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3CuoRMhRXvsxdYsNL4kmKDJyAhaDB7SmBn: first spend at block 851,253, then 1,201.17 BTC arrived; balance 1,201.17 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3CdzzKFGY7ZahrMCM1tBgoxrgSPUWX4RVY: first spend at block 851,253, then 1,201.17 BTC arrived; balance 1,201.17 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3KeG7RzDwGaTywRfQgPCQaeyMgi7C89eQc: first spend at block 851,253, then 1,201.17 BTC arrived; balance 1,201.17 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3CxK8MVHuqXW85z4MF7A4FYk8k6jKPFgPW: first spend at block 851,254, then 2,640.24 BTC arrived; balance 238.42 BTC. Prove control on a sibling address and fund one that has never spent.
+- 3FKkCxSZe1c4xZiVyJVBTbvzs9Lj1snqVC: first spend at block 851,247, then 1,215.78 BTC arrived; balance 3.60 BTC. Prove control on a sibling address and fund one that has never spent.
 
 ## Shared keys (one key break hits every address listed)
 
-- 03c7c11c93..: 94 addresses, 115,452.98 BTC
-- 03a6f3371f..: 94 addresses, 115,452.98 BTC
+- 03c7c11c93..: 94 addresses, 115,452.97 BTC
+- 03a6f3371f..: 94 addresses, 115,452.97 BTC
 
 ## Per address
 
@@ -109,12 +182,12 @@ Checked 99 addresses, 2026-12-11 06:28Z, public chain data (blockstream.info / m
 | 3KAGrSyTsKLckBgN7AiAfojbScfjGAHwFz | 59.8474 | 5 | yes | 2-of-3 multisig | 2/3 |
 | 3GTk9xdRHnPQ61Pm7Jnv2Z8hsXv5FMVyeY | 26.2107 | 6 | yes | 2-of-3 multisig | 2/3 |
 | 3FKkCxSZe1c4xZiVyJVBTbvzs9Lj1snqVC | 3.6015 | 3 | yes | 2-of-3 multisig | 2/3 |
-| 3MM2BiaXBACfKUtVsyNr2RDXyNEhunez6v | 0.0087 | 16 | yes | 2-of-3 multisig | 6/7 |
 | bc1qsu3umzp5s2ugrtxmdds5lxzssncf4hfzxh2wufcdp4n7cv4vy3gqkhwtff | 0.0070 | 0 | no |  | 0/0 |
-| 3AdKaaTBFPQgpFen9YERPmrfV7QVvkYQfp | 0.0031 | 6 | yes | 2-of-3 multisig | 2/3 |
 | 3HaHcbNmhJKgJ3dtbm2tg8XH87BJkRx7QE | 0.0001 | 5 | yes | 2-of-3 multisig | 3/5 |
 | 35cv1mcZBJkvkjY2KQSdmbo7Mq7E2yEVZD | 0.0000 | 6 | yes | 2-of-3 multisig | 2/4 |
 | 3J37HnDBzWN1sm65mbD9U5zvKrp2bzhuYJ | 0.0000 | 3 | yes | 2-of-3 multisig | 0/3 |
 | 3CdEWt1ARZJEejR2xtpdA3dUGk3f2eHGA8 | 0.0000 | 1 | yes | 2-of-3 multisig | 0/1 |
+| 3MM2BiaXBACfKUtVsyNr2RDXyNEhunez6v | 0.0000 | 21 | yes | 2-of-3 multisig | 6/8 |
+| 3AdKaaTBFPQgpFen9YERPmrfV7QVvkYQfp | 0.0000 | 10 | yes | 2-of-3 multisig | 2/4 |
 
 Method: an address is "revealed" once any coin at it has been spent (the spend publishes the public key or script). Taproot outputs show their key from creation. Change-to-self = a spend that sends change back to the same address, which keeps the remaining balance behind an already-public key. Fix for revealed balances: sweep to a fresh, never-spent address and send change to fresh addresses.
