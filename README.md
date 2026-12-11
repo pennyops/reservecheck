@@ -36,6 +36,10 @@ River says it avoids exposing public keys for reserve addresses. Check: 33,384.3
 
 Binance drained its old cold wallet 34xp4v.. (734 spends, key public for years) into 6 new addresses. Check on Dec 11: 255,017 BTC, all of it at never-spent addresses; the old wallet keeps 0.04 BTC; none of its last 11 spends returned change to itself. A clean migration. Full output: [sample_binance.md](sample_binance.md)
 
+## Sample: Twenty One Capital (13 disclosed addresses, Dec 11 2026)
+
+44,034.25 BTC total; 43,945.87 BTC (99.8%) at never-spent addresses. On Dec 3 2026 the company said that, aside from about 88 BTC "in the process of being moved", its bitcoin sits at addresses whose public keys have not been revealed. On Dec 11 (10:12 UTC) those 88.377 BTC were still unspent at 3MEa4sPyGLCf2xQR5k68gUsxYSosJ6UhJh, whose key has been public since its spends on Dec 7-8 2025. The claim is otherwise accurate; the move had not happened yet 8 days later. Full output: [sample_xxi.md](sample_xxi.md)
+
 ## Why it matters
 
 A key that has appeared on chain is the first thing a future quantum attacker (or any discrete-log break) can target. Coins behind never-spent hash addresses are not exposed that way. The fix needs no protocol change: sweep revealed balances to fresh addresses and never send change back to a spent address.
