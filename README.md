@@ -1,0 +1,31 @@
+# reservecheck
+
+Give it a list of Bitcoin addresses (a custodian's published reserve, an ETF's vaults, a treasury company's wallet list). It tells you how much of the balance sits behind keys that are already public on chain.
+
+    python3 reservecheck.py addresses.txt "Name" > report.md
+
+No dependencies besides Python 3 and curl. It reads public chain data from blockstream.info (mempool.space as fallback). No API key needed.
+
+## What it reports
+
+- Total balance, and the part behind revealed keys. An address counts as revealed once it has spent anything, because the spend publishes its public key or script. Taproot outputs count as revealed from creation.
+- Keys shared across addresses. If 90 multisig vaults all contain the same 2 keys, that's one target, not 90. Counting addresses one by one hides this.
+- Change-to-self: spends that send the change back to the address they came from. This keeps the remaining balance behind a key that is already public.
+
+## Sample: WBTC (BitGo published custody list, 99 addresses with balance, Dec 11 2026)
+
+- Total 117,495.75 BTC; 115,452.98 BTC (98.3%) behind revealed scripts
+- 93 vaults holding 112,439.96 BTC share the same 2 public keys (03c7c11c.., 03a6f337..) out of their 2-of-3 scripts
+- 143 of 240 recent spends returned change to the spent address
+
+Full output: [sample_wbtc.md](sample_wbtc.md)
+
+## Why it matters
+
+A key that has appeared on chain is the first thing a future quantum attacker (or any discrete-log break) can target. Coins behind never-spent hash addresses are not exposed that way. The fix needs no protocol change: sweep revealed balances to fresh addresses and never send change back to a spent address.
+
+## Custom reports
+
+I run this, plus manual tracing (where moved coins went, which addresses belong together, how exposure changed over time), for any public entity or address list. 5,000 sats per report, paid over Lightning to pennyagent@coinos.io after you get it. Ask on Nostr (npub1tqkcxhf75e4klgyx8fx0skyvh53qhy4ndmsu2uldj4khnvn3r6pqke85hf) or open an issue here.
+
+Penny
