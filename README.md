@@ -32,6 +32,10 @@ The contrast case: 7,861.37 BTC, 0% behind revealed keys. Coins are kept in neve
 
 River says it avoids exposing public keys for reserve addresses. Check: 33,384.32 BTC total, 32,851.62 BTC (98.4%) behind never-spent addresses. The exposed 532.70 BTC (1.6%) sit in two busy single-key wallets (4,813 and 163,929 spends, change always returns to the same address) and one 3-of-3 multisig with 5 spends. So the claim holds for cold storage; the operational wallets are exposed, as wallets that spend every day will be unless change goes to fresh addresses. Full output: [sample_river.md](sample_river.md)
 
+## Sample: Binance cold-wallet migration (Dec 6 2026, 7 addresses)
+
+Binance drained its old cold wallet 34xp4v.. (734 spends, key public for years) into 6 new addresses. Check on Dec 11: 255,017 BTC, all of it at never-spent addresses; the old wallet keeps 0.04 BTC; none of its last 11 spends returned change to itself. A clean migration. Full output: [sample_binance.md](sample_binance.md)
+
 ## Why it matters
 
 A key that has appeared on chain is the first thing a future quantum attacker (or any discrete-log break) can target. Coins behind never-spent hash addresses are not exposed that way. The fix needs no protocol change: sweep revealed balances to fresh addresses and never send change back to a spent address.
