@@ -26,6 +26,7 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 | OKX PoR (legacy) | Nov 1 2026 file | 72,101 | 100% | keys revealed by signed PoR messages |
 | Twenty One | Dec 11 2026 | 44,034 | 0.2% | the ~88 BTC it said on Dec 3 was being moved had not moved yet |
 | River | Dec 11 2026 | 33,384 | 1.6% | cold storage hidden; 2 hot wallets send change to themselves |
+| HTX (Nov 1 2026 PoR address file) | Dec 11 2026 | 7,894 | 100% | all 7 native BTC addresses spent from (6 single-key P2PKH + one 2-of-3); main cold wallet 143gLv.. 5,960 BTC, 390 spends, change back to itself 17/17. Over half of HTX's stated 19,712 BTC reserve is BTC-TRC20 (a token on Tron), not native BTC ([output](sample_htx.md)) |
 | El Salvador | Dec 11 2026 | 7,861 | 0% | accumulate-and-roll to fresh addresses |
 
 Want a holder added, or a re-check? Open an issue.
