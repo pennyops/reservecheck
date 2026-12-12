@@ -1,45 +1,43 @@
-# Key-exposure check: Binance: Sept 1 2026 PoR BTC address file (54) + Dec 6 migration destinations (8) + Dec 11 3M219 destinations (2)
+# Key-exposure check: Binance: Sept 1 2026 PoR BTC address file + Dec 6 migration destinations (8) + Dec 11 3M219 destinations
 
-Checked 64 addresses, 2026-12-12 02:36Z, public chain data (blockstream.info / mempool.space).
+Checked 64 addresses, 2026-12-12 10:04Z, public chain data (blockstream.info / mempool.space).
 
-- Total balance: 620,568.20 BTC
-- Behind revealed keys/scripts (spent before, taproot, or signed PoR message): 200,041.88 BTC (32.2%)
-- Behind hidden keys (never spent): 420,526.32 BTC
-- Change-to-self: 188/291 recent spends pay change back to the address they spent from
+- Total balance: 620,606.60 BTC
+- Behind revealed keys/scripts (spent before, taproot, or signed PoR message): 114,178.64 BTC (18.4%)
+- Behind hidden keys (never spent): 506,427.96 BTC
+- Change-to-self: 186/291 recent spends pay change back to the address they spent from
 - Distinct public keys seen: 55; keys reused across 2+ addresses: 0
 
 ## Funded after a test spend revealed the key (<=3 spends, most of the balance arrived later)
 
-- bc1qa3zz79vvex6qztn3euqldw5xnwgyfjnut4926r: first spend at block 979,640, then 105,901.64 BTC arrived; balance 105,901.64 BTC. Prove control on a sibling address and fund one that has never spent.
 - bc1q5qvs2dzzydqt4ygfn0k0ertjnv8ctytgcdz7l0: first spend at block 869,206, then 3,529.56 BTC arrived; balance 1,798.53 BTC. Prove control on a sibling address and fund one that has never spent.
 
 ## Per address
 
 | address | BTC | spends | revealed | script | change-to-self |
 |---|---:|---:|---|---|---|
-| bc1qa3zz79vvex6qztn3euqldw5xnwgyfjnut4926r | 105,901.6381 | 1 | yes | single key (P2WPKH) | 0/1 |
-| bc1q5kvqgze3ryd78xw0txfluk8qpk4yklfrzag2wd | 80,000.0000 | 0 | no |  | 0/0 |
+| bc1q5kvqgze3ryd78xw0txfluk8qpk4yklfrzag2wd | 100,000.0000 | 0 | no |  | 0/0 |
 | bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc | 66,000.0000 | 0 | no |  | 0/0 |
+| bc1qthemhrvrfjprg8jgnph2pxvxl2phkznf3t77ph | 54,000.0000 | 0 | no |  | 0/0 |
+| bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5 | 53,000.0000 | 0 | no |  | 0/0 |
+| bc1qhauqjz4wae4tr4f52pjze5fwsfvq44lm4ajr8y | 50,901.6431 | 0 | no |  | 0/0 |
+| bc1q3rmpl50ppalxsd7szg6w3wyu00s6e0c0wme6mz | 47,927.0774 | 0 | no |  | 0/0 |
 | bc1qa48crqszqflx93ytzhwwr5lnkkjzaq9qg37mdd | 47,581.8919 | 0 | no |  | 0/0 |
-| bc1qthemhrvrfjprg8jgnph2pxvxl2phkznf3t77ph | 44,000.0000 | 0 | no |  | 0/0 |
 | bc1q70wy90qqr4vh5js7mkull8t27uagvdhxvmaejh | 44,000.0000 | 0 | no |  | 0/0 |
+| bc1qufj6y9n2l7r738n53gydte9j65qar6ja06m33m | 43,017.3508 | 0 | no |  | 0/0 |
 | 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw | 41,900.5828 | 79 | yes | single key (P2PKH) | 9/9 |
-| bc1qhauqjz4wae4tr4f52pjze5fwsfvq44lm4ajr8y | 40,000.0000 | 0 | no |  | 0/0 |
-| bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5 | 38,000.0000 | 0 | no |  | 0/0 |
-| bc1q3rmpl50ppalxsd7szg6w3wyu00s6e0c0wme6mz | 37,927.0774 | 0 | no |  | 0/0 |
-| bc1qufj6y9n2l7r738n53gydte9j65qar6ja06m33m | 23,017.3508 | 0 | no |  | 0/0 |
-| 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN | 15,329.0040 | 654 | yes | single key (P2PKH) | 8/8 |
-| 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 | 15,050.9913 | 481 | yes | single key (P2PKH) | 24/24 |
+| 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 | 35,050.9913 | 481 | yes | single key (P2PKH) | 23/23 |
+| 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN | 15,357.9323 | 654 | yes | single key (P2PKH) | 8/8 |
 | bc1q7t9fxfaakmtk8pj7tdxjvwsng6y9x76czuaf5h | 6,452.0001 | 17 | yes | single key (P2WPKH) | 8/8 |
 | 1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm | 4,105.3492 | 40 | yes | single key (P2PKH) | 10/10 |
-| 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW | 3,648.7593 | 379 | yes | single key (P2PKH) | 4/4 |
+| 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW | 3,654.3240 | 379 | yes | single key (P2PKH) | 4/4 |
 | bc1q32lyrhp9zpww22phqjwwmelta0c8a5q990ghs6 | 2,867.6866 | 315 | yes | single key (P2WPKH) | 12/12 |
 | bc1q5qvs2dzzydqt4ygfn0k0ertjnv8ctytgcdz7l0 | 1,798.5299 | 2 | yes | single key (P2WPKH) | 2/2 |
 | bc1qdtmav38lca8yu3rrcknnqx5242cckgxqws7m72 | 1,549.5444 | 237 | yes | single key (P2WPKH) | 7/7 |
 | bc1qquax5zzensg9mkejdgq3q3h76v34cug96zk0f6 | 460.9705 | 17 | yes | single key (P2WPKH) | 9/9 |
-| 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS | 388.0590 | 311 | yes | single key (P2PKH) | 10/10 |
+| 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS | 391.6945 | 311 | yes | single key (P2PKH) | 10/10 |
 | bc1q5rsc4uscnmemlwru8xsys26k3xgxewqfnf3k7j | 300.9999 | 6 | yes | single key (P2WPKH) | 3/4 |
-| bc1q5n5dy7jgqhmpnmx44d3780qefzaphjreds0z9y | 181.7478 | 319 | yes | single key (P2WPKH) | 9/9 |
+| bc1q5n5dy7jgqhmpnmx44d3780qefzaphjreds0z9y | 182.0157 | 319 | yes | single key (P2WPKH) | 8/8 |
 | bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en | 100.0196 | 4 | yes | single key (P2WPKH) | 3/3 |
 | bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h | 5.5392 | 2585066 | yes | single key (P2WPKH) | 15/15 |
 | bc1qq393eyjh8hdjvcchy0mxquhh9wx8h3kzlkchfs | 0.4119 | 6936 | yes | single key (P2WPKH) | 19/19 |
@@ -81,5 +79,6 @@ Checked 64 addresses, 2026-12-12 02:36Z, public chain data (blockstream.info / m
 | 3E97AjYaCq9QYnfFMtBCYiCEsN956Rvpj2 | 0.0000 | 63 | yes | single key (P2WPKH) | 0/8 |
 | 3Nm3c4gqVmvCmeP1sYvDchbb1r4QMu6emn | 0.0000 | 1 | yes | single key (P2WPKH) | 0/1 |
 | 32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb | 0.0000 | 5 | yes | single key (P2WPKH) | 0/4 |
+| bc1qa3zz79vvex6qztn3euqldw5xnwgyfjnut4926r | 0.0000 | 3 | yes | single key (P2WPKH) | 0/3 |
 
 Method: an address is "revealed" once any coin at it has been spent (the spend publishes the public key or script). Taproot outputs show their key from creation. Change-to-self = a spend that sends change back to the same address, which keeps the remaining balance behind an already-public key. Fix for revealed balances: sweep to a fresh, never-spent address and send change to fresh addresses.
