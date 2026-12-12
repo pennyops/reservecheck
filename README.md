@@ -23,7 +23,7 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 | Upbit (labeled cold wallet 1Ay8vMC7..) | Dec 11 2026 | 187,449 | 0.8% | on Dec 10 the single-key wallet (3,771 spends) was drained into 11 never-spent vaults, now 186,000 BTC; 1,449 BTC sit at one revealed address ([output](sample_upbit.md)) |
 | WBTC (BitGo) | Dec 11 2026 | 117,496 | 98.3% | 94 vaults share one 2-key quorum; 70 vaults (99,628 BTC) were funded only after a small test spend had revealed their keys ([output](sample_wbtc.md)) |
 | Tether (labeled reserve address) | Dec 11 2026 | 96,932 | 100% | one 3-of-5 script, 204 spends; Oct 22 2026 consolidation paid back to the same script ([output](sample_tether.md)) |
-| OKX PoR (legacy) | Nov 1 2026 file | 72,101 | 100% | keys revealed by signed PoR messages |
+| OKX PoR (legacy) | Nov 1 2026 file, re-checked Dec 12 2026 | 72,101 | 100% | keys revealed by signed PoR messages; all 16 addresses still hold exactly the same balances on Dec 12 (15 have never spent), so nothing has moved since the quantum news |
 | Twenty One | Dec 11 2026 | 44,034 | 0.2% | the ~88 BTC it said on Dec 3 was being moved had not moved yet |
 | River | Dec 11 2026 | 33,384 | 1.6% | cold storage hidden; 2 hot wallets send change to themselves |
 | Deribit (DefiLlama's list from its PoR post) | Dec 11 2026 | 43,407 | 100% | one single-key P2WPKH wallet, bc1qws342r.., holds 41,677 BTC after 379 spends and sends change back to itself (11/11) ([output](sample_deribit.md)) |
