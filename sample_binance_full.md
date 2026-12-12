@@ -1,10 +1,10 @@
-# Key-exposure check: Binance: Sept 1 2026 PoR BTC address file (54) + Dec 6 migration destinations (6) + Dec 11 3M219 destinations (2)
+# Key-exposure check: Binance: Sept 1 2026 PoR BTC address file (54) + Dec 6 migration destinations (7) + Dec 11 3M219 destinations (2)
 
-Checked 62 addresses, 2026-12-11 22:06Z, public chain data (blockstream.info / mempool.space).
+Checked 63 addresses, 2026-12-12 02:32Z, public chain data (blockstream.info / mempool.space).
 
-- Total balance: 535,059.23 BTC
-- Behind revealed keys/scripts (spent before, taproot, or signed PoR message): 200,041.88 BTC (37.4%)
-- Behind hidden keys (never spent): 335,017.35 BTC
+- Total balance: 582,641.12 BTC
+- Behind revealed keys/scripts (spent before, taproot, or signed PoR message): 200,041.88 BTC (34.3%)
+- Behind hidden keys (never spent): 382,599.24 BTC
 - Change-to-self: 188/291 recent spends pay change back to the address they spent from
 - Distinct public keys seen: 55; keys reused across 2+ addresses: 0
 
@@ -20,6 +20,7 @@ Checked 62 addresses, 2026-12-11 22:06Z, public chain data (blockstream.info / m
 | bc1qa3zz79vvex6qztn3euqldw5xnwgyfjnut4926r | 105,901.6381 | 1 | yes | single key (P2WPKH) | 0/1 |
 | bc1q5kvqgze3ryd78xw0txfluk8qpk4yklfrzag2wd | 80,000.0000 | 0 | no |  | 0/0 |
 | bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc | 66,000.0000 | 0 | no |  | 0/0 |
+| bc1qa48crqszqflx93ytzhwwr5lnkkjzaq9qg37mdd | 47,581.8919 | 0 | no |  | 0/0 |
 | bc1qthemhrvrfjprg8jgnph2pxvxl2phkznf3t77ph | 44,000.0000 | 0 | no |  | 0/0 |
 | bc1q70wy90qqr4vh5js7mkull8t27uagvdhxvmaejh | 44,000.0000 | 0 | no |  | 0/0 |
 | 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw | 41,900.5828 | 79 | yes | single key (P2PKH) | 9/9 |
