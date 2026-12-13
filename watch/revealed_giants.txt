@@ -1,0 +1,15 @@
+# Large cold addresses whose public keys are already on chain (they have spent before). Labels: public lists or explorer tags, see README.
+bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97 Bitfinex cold (explorer tag)
+bc1ql49ydapnjafl5t2cp9zqpjwe6pdgmxy98859v2 Robinhood cold, single key (BitInfoCharts tag)
+bc1qjasf9z3h7w3jspkhtgatgpyvvzgpa2wwd2lr0eh5tx44reyn2k7sfc27a4 Tether reserve (published)
+3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb unlabeled 68k BTC
+3MgEAFWu1HKSnZ5ZsC8qf61ZW18xrP5pgd unattributed (explorer tags conflict)
+bc1q4j7fcl8zx5yl56j00nkqez9zf3f6ggqchwzzcs5hjxwqhsgxvavq3qfgpr Coincheck cold 2-of-2 (explorer tag)
+1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM Bithumb cold P2PKH (Arkham tag only)
+1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw Binance (PoR list)
+1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 Binance (PoR list)
+12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN Binance (PoR list)
+bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9 Crypto.com (published list)
+bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l Bitbank cold 2-of-2 (Arkham tag)
+bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy Deribit, single key (published list)
+1CY7fykRLWXeSbKB885Kr4KjQxmDdvW923 OKX (key revealed by signed PoR message)
