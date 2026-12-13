@@ -12,6 +12,8 @@ LISTS = [
      'Destinations of the Dec 10 Upbit move; none had spent when listed.'),
     ('Coinbase cold vaults with revealed keys', 'watch/coinbase_revealed.txt',
      'Coinbase says its cold wallets move to one-time keys by Jan 19 2027. A drop to ~0 here means these moved.'),
+    ('Largest cold addresses with revealed keys', 'watch/revealed_giants.txt',
+     'Single addresses holding thousands of BTC behind public keys. A drop to ~0 means the holder moved off the revealed key.'),
 ]
 
 def state(addrs):
@@ -35,7 +37,9 @@ def main():
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     new, lines = {}, ['# Custody watch', '', f'Last run: {now}. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).', '']
     for title, path, note in LISTS:
-        A = [l.split()[0] for l in open(path) if l.strip() and not l.startswith('#')]
+        rows = [l.strip().split(None, 1) for l in open(path) if l.strip() and not l.startswith('#')]
+        A = [r[0] for r in rows]
+        label = {r[0]: (r[1] if len(r) > 1 else '') for r in rows}
         S = state(A)
         if len(S) < len(A):
             lines += [f'## {title}', '', f'Fetch incomplete ({len(S)}/{len(A)}); keeping the previous numbers.', '']
@@ -52,6 +56,12 @@ def main():
                   f'- First spends since last run: {len(first)}' + (''.join(f'\n  - `{a}`' for a in first)),
                   f'- Balance changes of 1 BTC or more since last run: {len(moved)}' +
                   ''.join(f'\n  - `{a}`: {old[a]["bal"]:,.2f} -> {S[a]["bal"]:,.2f}' for a in moved[:20]), '']
+        if any(label.values()):
+            lines += ['| Address | Label | BTC | Change since last run |', '|---|---|---:|---:|']
+            for a in sorted(A, key=lambda x: -S[x]['bal']):
+                d = S[a]['bal'] - old[a]['bal'] if a in old else 0
+                lines.append(f'| `{a[:10]}..{a[-4:]}` | {label[a]} | {S[a]["bal"]:,.0f} | {d:+,.0f} |')
+            lines.append('')
         new[path] = S
     json.dump(new, open('watch/state.json', 'w'), indent=0, sort_keys=True)
     open('STATUS.md', 'w').write('\n'.join(lines) + '\n')
