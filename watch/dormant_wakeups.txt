@@ -1,0 +1,2 @@
+# Destinations of long-dormant coins that woke up (first spend after years). Watched for the next hop.
+bc1qg7t6s7tvg6nzd0pwuzeysffrzdmnh0hntpsjhlugzj8n26l5susqw80d98 from 1812yXzG..NBNT (3,900.91 BTC, dormant 2020-05-24 to 2026-12-13, block 980,043)
