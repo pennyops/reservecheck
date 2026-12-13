@@ -39,6 +39,14 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 
 Want a holder added, or a re-check? Open an issue.
 
+## Since the warning: who moved, who added (Dec 1 - Dec 13 2026)
+
+Net flow at the largest revealed-key addresses of each published list, block 978,300 (Dec 1) to 979,960 (Dec 13). Script: [scoreboard.py](scoreboard.py), data: [examples/scoreboard_dec13.json](examples/scoreboard_dec13.json).
+
+- Moved off revealed keys: WBTC (115,853 BTC to 89 never-spent P2WSH, Dec 12), Upbit (1Ay8.. drain Dec 10), Binance (3M219.. and bc1qa3zz.. emptied).
+- Still adding to revealed keys: Binance 1Pzaqw98.. +27,372 BTC and 12VuUfQH.. +3,096; Deribit bc1qws342r.. +3,200; Gate 162bzZT2.. +2,748; Bybit's three ~9,000 BTC cold wallets +1,100 together; HTX 143gLvWY.. +259.
+- No change: OKX signed-PoR addresses, MEXC, Bitfinex cold (157,010 BTC), BITB vaults.
+
 ## Sample: WBTC (BitGo published custody list, 99 addresses with balance, Dec 11 2026)
 
 - Total 117,495.75 BTC; 115,452.98 BTC (98.3%) behind revealed scripts
