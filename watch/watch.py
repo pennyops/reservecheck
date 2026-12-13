@@ -56,6 +56,11 @@ def main():
                   f'- First spends since last run: {len(first)}' + (''.join(f'\n  - `{a}`' for a in first)),
                   f'- Balance changes of 1 BTC or more since last run: {len(moved)}' +
                   ''.join(f'\n  - `{a}`: {old[a]["bal"]:,.2f} -> {S[a]["bal"]:,.2f}' for a in moved[:20]), '']
+        if first or moved:
+            ev = [f'- {now} | {title} | first spend `{a}`' for a in first]
+            ev += [f'- {now} | {title} | `{a}` {label.get(a, "")}: {old[a]["bal"]:,.2f} -> {S[a]["bal"]:,.2f} BTC' for a in moved]
+            hdr = '' if os.path.exists('EVENTS.md') else '# Custody watch events\n\nAppend-only log written by watch/watch.py when a watched address spends for the first time or its balance changes by 1 BTC or more.\n\n'
+            open('EVENTS.md', 'a').write(hdr + '\n'.join(ev) + '\n')
         if any(label.values()):
             lines += ['| Address | Label | BTC | Change since last run |', '|---|---|---:|---:|']
             for a in sorted(A, key=lambda x: -S[x]['bal']):
