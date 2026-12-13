@@ -2,10 +2,23 @@
 address (>=300 BTC now or listed) the net change since block H0 (Dec 2 2026 quantum warning ~978,300).
 Output JSON to argv[1]. Uses blockchain.info multiaddr only."""
 import json, subprocess, sys, time, re, glob
-sys.path.insert(0, '/workspace/projects/tools')
-from bci import state
+def state(addrs):
+    out = {}
+    addrs = list(dict.fromkeys(addrs))
+    for i in range(0, len(addrs), 50):
+        chunk = addrs[i:i + 50]
+        for k in range(3):
+            r = subprocess.run(['curl', '-s', '-m', '40', 'https://blockchain.info/multiaddr?n=0&active=' + '|'.join(chunk)], capture_output=True, text=True).stdout
+            try:
+                for x in json.loads(r)['addresses']:
+                    out[x['address']] = {'bal': x['final_balance'] / 1e8, 'n_tx': x['n_tx'], 'sent': x['total_sent'] > 0}
+                break
+            except Exception: time.sleep(5 * (k + 1))
+        time.sleep(2)
+    return out
 H0 = 978300
-R = '/workspace/projects/reservecheck/'
+import os
+R = os.environ.get('LISTS_DIR', '.') + '/'  # directory holding the address list files
 LISTS = {'Binance PoR Sep26': 'binance_por_sep26_btc.txt', 'Bybit PoR May26': 'bybit_por_may26.txt',
          'OKX signed PoR': 'okx_p2pkh_signed.txt', 'Deribit': 'deribit_btc_cexbook.txt', 'Crypto.com': 'cryptoCom_btc_cexbook.txt',
          'Gate': 'gateIo_btc_cexbook.txt', 'KuCoin': 'kucoin_btc_cexbook.txt', 'HTX': 'htx_btc.txt', 'Bitget': 'bitget_btc_cexbook.txt',
