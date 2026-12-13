@@ -1,6 +1,6 @@
 # Custody watch
 
-Last run: 2026-12-13 22:19 UTC. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).
+Last run: 2026-12-13 22:27 UTC. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).
 
 ## WBTC proof-of-reserve (108 P2WSH, live API list Dec 13 2026)
 
