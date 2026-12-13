@@ -2,6 +2,8 @@
 
 Give it a list of Bitcoin addresses (a custodian's published reserve, an ETF's vaults, a treasury company's wallet list). It tells you how much of the balance sits behind keys that are already public on chain.
 
+**Live watch:** [STATUS.md](STATUS.md) is refreshed daily by a GitHub Action. It tracks WBTC's 108 new vaults (first spend = scripts revealed), the Upbit Dec 10 vaults, and Coinbase's revealed-key cold vaults (due to move by Jan 19).
+
     python3 reservecheck.py addresses.txt "Name" > report.md
 
 No dependencies besides Python 3 and curl. It reads public chain data from blockstream.info (mempool.space as fallback). No API key needed.
