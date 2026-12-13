@@ -1,0 +1,627 @@
+{
+ "Binance PoR Sep26": {
+  "n": 54,
+  "fetched": 54,
+  "total": 114291.94,
+  "revealed": 114291.94,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw",
+    "bal": 41900.58282692,
+    "n_tx": 226,
+    "txs_since": 1,
+    "net_since": -352.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7",
+    "bal": 35050.99134439,
+    "n_tx": 556,
+    "txs_since": 78,
+    "net_since": 27371.99,
+    "inflow_since": 80352.0,
+    "trunc": false
+   },
+   {
+    "addr": "12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN",
+    "bal": 15374.16683534,
+    "n_tx": 1346,
+    "txs_since": 28,
+    "net_since": 3095.91,
+    "inflow_since": 3801.91,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q7t9fxfaakmtk8pj7tdxjvwsng6y9x76czuaf5h",
+    "bal": 6452.00013539,
+    "n_tx": 77,
+    "txs_since": 1,
+    "net_since": 180.0,
+    "inflow_since": 180.0,
+    "trunc": false
+   },
+   {
+    "addr": "1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm",
+    "bal": 4105.34917603,
+    "n_tx": 175,
+    "txs_since": 7,
+    "net_since": 56.0,
+    "inflow_since": 96.0,
+    "trunc": false
+   },
+   {
+    "addr": "1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW",
+    "bal": 3666.59351995,
+    "n_tx": 1106,
+    "txs_since": 12,
+    "net_since": 356.57,
+    "inflow_since": 403.87,
+    "trunc": false
+   }
+  ]
+ },
+ "Bybit PoR May26": {
+  "n": 21,
+  "fetched": 21,
+  "total": 34968.37,
+  "revealed": 34968.37,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "bc1qr7dl0rtnfvzkfqrvctpk068c8zluknkzapwhe9",
+    "bal": 9000.00332406,
+    "n_tx": 45,
+    "txs_since": 1,
+    "net_since": 300.0,
+    "inflow_since": 300.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q0npwm7hphq4w3pn0m4nr5hmum2sdg725edylgn",
+    "bal": 9000.00195006,
+    "n_tx": 24,
+    "txs_since": 2,
+    "net_since": 600.0,
+    "inflow_since": 600.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qqc0h2sxt9lvrsqt90rtpjqnjj7qcwv457g28h2",
+    "bal": 8900.00194423,
+    "n_tx": 30,
+    "txs_since": 1,
+    "net_since": 200.0,
+    "inflow_since": 200.0,
+    "trunc": false
+   },
+   {
+    "addr": "14ug9BVtGnxY8ezvd5cr1PXHeXBYXkpsdw",
+    "bal": 1465.00668636,
+    "n_tx": 61,
+    "txs_since": 6,
+    "net_since": 245.0,
+    "inflow_since": 600.0,
+    "trunc": false
+   },
+   {
+    "addr": "12rFmDggwCNrRL6vuPEjzCDSskTRPjDajP",
+    "bal": 1440.00841008,
+    "n_tx": 53,
+    "txs_since": 7,
+    "net_since": 540.0,
+    "inflow_since": 900.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q2qqqt87kh33s0er58akh7v9cwjgd83z5smh9rp",
+    "bal": 1300.46620359,
+    "n_tx": 269,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "OKX signed PoR": {
+  "n": 16,
+  "fetched": 16,
+  "total": 72101.0,
+  "revealed": 5000.0,
+  "pct": 6.9,
+  "big": [
+   {
+    "addr": "1LnoZawVFFQihU8d8ntxLMpYheZUfyeVAK",
+    "bal": 5000.00142118,
+    "n_tx": 143,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "Deribit": {
+  "n": 17,
+  "fetched": 17,
+  "total": 43451.51,
+  "revealed": 43451.51,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy",
+    "bal": 42677.00018642,
+    "n_tx": 383,
+    "txs_since": 13,
+    "net_since": 3200.0,
+    "inflow_since": 5000.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qnecufhyxp2dlymcs63asygydjs9x2k55scuc5s",
+    "bal": 508.37334696,
+    "n_tx": 1194,
+    "txs_since": 65,
+    "net_since": 324.14,
+    "inflow_since": 13909.9,
+    "trunc": false
+   }
+  ]
+ },
+ "Crypto.com": {
+  "n": 8,
+  "fetched": 8,
+  "total": 24456.86,
+  "revealed": 24456.86,
+  "pct": 100.0,
+  "big": []
+ },
+ "Gate": {
+  "n": 14,
+  "fetched": 14,
+  "total": 23960.31,
+  "revealed": 23955.3,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw",
+    "bal": 14120.304276,
+    "n_tx": 1447,
+    "txs_since": 10,
+    "net_since": 2748.31,
+    "inflow_since": 4225.75,
+    "trunc": false
+   },
+   {
+    "addr": "3HroDXv8hmzKRtaSfBffRgedKpru8fgy6M",
+    "bal": 5285.36229178,
+    "n_tx": 172,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "1ECeVF6wfbiihCRrrpRnkbwrWsZfYmixMG",
+    "bal": 1838.75153471,
+    "n_tx": 15,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "14kmvhQrWrNEHbrSKBySj4qHGjemDtS3SF",
+    "bal": 971.20562837,
+    "n_tx": 56,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "38PFUcFi7o7RVYYJjWCodU9t9yiQ9Qt8Gw",
+    "bal": 861.00987204,
+    "n_tx": 32,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "1HpED69tpKSaEaWpY3Udt1DtcVcuCUoh2Y",
+    "bal": 469.46899723,
+    "n_tx": 55,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "KuCoin": {
+  "n": 162,
+  "fetched": 162,
+  "total": 9013.4,
+  "revealed": 9013.4,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "bc1qzdw6z3hylzqv948uxv54sxaqmjma78jnv0me5ue6zw2c2ywn6gkqswecd0",
+    "bal": 2009.9997967,
+    "n_tx": 25,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qv8kc5nnknzq5w2fn9r5d99mk2nr368qxwuzkvf9h2psnt8dv5c7q0ch2xn",
+    "bal": 1459.45735297,
+    "n_tx": 52,
+    "txs_since": 3,
+    "net_since": 300.0,
+    "inflow_since": 300.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qkqhnc90yyryytg25tvdp8qgzqntcfm9t3p5ht35pk6d59qnmw4ssqvrfn8",
+    "bal": 1369.9996723,
+    "n_tx": 22,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qjxk5mze9dh05tpfse23kc940rtts0zevz900qjmyaya7g9w7fzas8a3dkw",
+    "bal": 1303.8200803,
+    "n_tx": 21,
+    "txs_since": 1,
+    "net_since": 100.0,
+    "inflow_since": 100.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qml39aq9mdlu4qz4pve3w3k6e432kp56udn6zuf8f9r78w6dzdmys7y2d92",
+    "bal": 1303.34546044,
+    "n_tx": 22,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "33Ese6S6Q1b5X8WZZdQkkh17GTKjk5br6U",
+    "bal": 577.31724187,
+    "n_tx": 38,
+    "txs_since": 1,
+    "net_since": 100.0,
+    "inflow_since": 100.0,
+    "trunc": false
+   }
+  ]
+ },
+ "HTX": {
+  "n": 7,
+  "fetched": 7,
+  "total": 7883.14,
+  "revealed": 7883.14,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "143gLvWYUojXaWZRrxquRKpVNTkhmr415B",
+    "bal": 5959.70301249,
+    "n_tx": 642,
+    "txs_since": 17,
+    "net_since": 259.0,
+    "inflow_since": 259.0,
+    "trunc": false
+   },
+   {
+    "addr": "12qTdZHx6f77aQ74CPCZGSY47VaRwYjVD8",
+    "bal": 970.80763665,
+    "n_tx": 44,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "1LXzGrDQqKqVBqxfGDUyhC6rTRBN5s8Sbj",
+    "bal": 829.6772049,
+    "n_tx": 27,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "Bitget": {
+  "n": 28,
+  "fetched": 28,
+  "total": 26447.55,
+  "revealed": 26447.55,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "3DSST4myyyRbiGzgCBE1RVHY7GRjDCh4n9",
+    "bal": 4000.69522225,
+    "n_tx": 44,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "32qqF3w9W96S6br5x3cR75fgtFZwshjh4X",
+    "bal": 3597.2597848,
+    "n_tx": 231,
+    "txs_since": 20,
+    "net_since": -6063.74,
+    "inflow_since": 1536.26,
+    "trunc": false
+   },
+   {
+    "addr": "3NnoMUQnURz29QLJcvQ5Xy6ztgJ4TYmqY3",
+    "bal": 3047.16826372,
+    "n_tx": 14,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "3Gm1h16ov9cH4o4mChapGUai61K1bAXL3c",
+    "bal": 3004.78605763,
+    "n_tx": 35,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "3PSEjhkUQDGRNDPWqAcPhy9tEY6g6AHgPN",
+    "bal": 3000.0499,
+    "n_tx": 4,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "33FyMfJMRnqNvQiPDvE13L9cRHaEAXQziE",
+    "bal": 2000.0299,
+    "n_tx": 3,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "MEXC": {
+  "n": 34,
+  "fetched": 34,
+  "total": 15149.78,
+  "revealed": 15149.78,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "bc1qrlsks7xe755m05zfreyjdxn34rypc4lnghtcwc",
+    "bal": 5531.2074318,
+    "n_tx": 581,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qnzf53fl4a0lh00p9207c456xkk9fmgdnm6tyky",
+    "bal": 2000.00094705,
+    "n_tx": 7,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "19KYQDpyssRUtpfa4pfAWiNQLeysThd1us",
+    "bal": 1000.000065,
+    "n_tx": 8,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "1MDVjZdX8QD212pT8Z8EMP7DuFQHKqN3mx",
+    "bal": 1000.0,
+    "n_tx": 10,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "Kraken": {
+  "n": 14,
+  "fetched": 14,
+  "total": 0.0,
+  "revealed": 0.0,
+  "pct": null,
+  "big": []
+ },
+ "Bitfinex": {
+  "n": 3,
+  "fetched": 3,
+  "total": 169343.6,
+  "revealed": 169343.6,
+  "pct": 100.0,
+  "big": [
+   {
+    "addr": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+    "bal": 157010.08338303,
+    "n_tx": 358,
+    "txs_since": 1,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "WBTC old list": {
+  "n": 99,
+  "fetched": 99,
+  "total": 2042.76,
+  "revealed": 0.0,
+  "pct": 0.0,
+  "big": []
+ },
+ "WBTC new list": {
+  "n": 108,
+  "fetched": 108,
+  "total": 117803.2,
+  "revealed": 0,
+  "pct": 0.0,
+  "big": []
+ },
+ "cbBTC": {
+  "n": 46,
+  "fetched": 46,
+  "total": 105420.01,
+  "revealed": 28163.21,
+  "pct": 26.7,
+  "big": [
+   {
+    "addr": "bc1qsefydr2r5ysjep7z4zelvz0ulmj29vlvarraqg",
+    "bal": 3325.8363461,
+    "n_tx": 23,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qd38acwh6pc44tpuz3me77d8pjtf3qvgmvkqg9z",
+    "bal": 3303.73148599,
+    "n_tx": 65,
+    "txs_since": 1,
+    "net_since": 3303.0,
+    "inflow_since": 3303.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q8xmrw58we56y4hegw9q6548ua8a05n9u2cdrqv",
+    "bal": 3167.99161069,
+    "n_tx": 14,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qgf263kwygczp5v06umslgpdq9qcswv3ewesxfe",
+    "bal": 2878.66222865,
+    "n_tx": 9,
+    "txs_since": 2,
+    "net_since": -264.46,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qv4ex9zyhcs385mqzc9whrnhjjmw2xqhhy3dah2",
+    "bal": 2869.95006108,
+    "n_tx": 15,
+    "txs_since": 4,
+    "net_since": -273.17,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qv7pjljug2y3zvahdu025e4mcq6f5m6cn0w9rt4",
+    "bal": 2718.87053291,
+    "n_tx": 16,
+    "txs_since": 4,
+    "net_since": -417.07,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "BITB": {
+  "n": 39,
+  "fetched": 39,
+  "total": 13187.64,
+  "revealed": 11987.64,
+  "pct": 90.9,
+  "big": [
+   {
+    "addr": "bc1qqdrcrthxpz070tayd6mg6f2mgz57rm3lktyywe",
+    "bal": 650.00000954,
+    "n_tx": 17,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q4yltkx4gyxquuapu0ffka67u0z0j8ydm67ts0n",
+    "bal": 602.92926172,
+    "n_tx": 24,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q5g6z2sjs4wzcegpg5f80v2hghd4xrg4g27cafc",
+    "bal": 600.00886171,
+    "n_tx": 8,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q0x6mm7jmrg08x465cwxde4lvu60fzc4a6pq2kd",
+    "bal": 600.00003139,
+    "n_tx": 9,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1qalcwea9td0gcl6e7ulmnfg7dcqhd5yhf4gr7mu",
+    "bal": 600.00002047,
+    "n_tx": 7,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   },
+   {
+    "addr": "bc1q455c026szlpmmcnvjnhzz50xsvl6ddyfpyd202",
+    "bal": 599.99305545,
+    "n_tx": 7,
+    "txs_since": 0,
+    "net_since": 0.0,
+    "inflow_since": 0.0,
+    "trunc": false
+   }
+  ]
+ },
+ "El Salvador": {
+  "n": 20,
+  "fetched": 20,
+  "total": 7863.37,
+  "revealed": 0.0,
+  "pct": 0.0,
+  "big": []
+ }
+}
