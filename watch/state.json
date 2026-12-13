@@ -56,6 +56,13 @@
 "sent": true
 }
 },
+"watch/dormant_wakeups.txt": {
+"bc1qg7t6s7tvg6nzd0pwuzeysffrzdmnh0hntpsjhlugzj8n26l5susqw80d98": {
+"bal": 3900.91408504,
+"n_tx": 1,
+"sent": false
+}
+},
 "watch/revealed_giants.txt": {
 "12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN": {
 "bal": 15399.24263335,

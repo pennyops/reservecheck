@@ -1,6 +1,6 @@
 # Custody watch
 
-Last run: 2026-12-13 22:27 UTC. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).
+Last run: 2026-12-13 22:32 UTC. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).
 
 ## WBTC proof-of-reserve (108 P2WSH, live API list Dec 13 2026)
 
@@ -58,4 +58,18 @@ Single addresses holding thousands of BTC behind public keys. A drop to ~0 means
 | `bc1qx2x5cq..pd9l` | Bitbank cold 2-of-2 (Arkham tag) | 21,559 | +0 |
 | `12VuUfQHTG..GEzN` | Binance (PoR list) | 15,399 | +0 |
 | `1CY7fykRLW..W923` | OKX (key revealed by signed PoR message) | 10,000 | +0 |
+
+## Dormant coins that woke up (destinations)
+
+Where long-dormant coins went on their first spend. A further move shows whether it was a key migration or a sale.
+
+- Addresses: 1
+- Balance: 3,900.91 BTC
+- Ever spent from (script revealed): 0 of 1
+- First spends since last run: 0
+- Balance changes of 1 BTC or more since last run: 0
+
+| Address | Label | BTC | Change since last run |
+|---|---|---:|---:|
+| `bc1qg7t6s7..0d98` | from 1812yXzG..NBNT (3,900.91 BTC, dormant 2020-05-24 to 2026-12-13, block 980,043) | 3,901 | +0 |
 
