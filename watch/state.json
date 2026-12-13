@@ -56,6 +56,78 @@
 "sent": true
 }
 },
+"watch/revealed_giants.txt": {
+"12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN": {
+"bal": 15399.24263335,
+"n_tx": 1347,
+"sent": true
+},
+"1CY7fykRLWXeSbKB885Kr4KjQxmDdvW923": {
+"bal": 10000.00046482,
+"n_tx": 88,
+"sent": false
+},
+"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM": {
+"bal": 42013.74012244,
+"n_tx": 1518,
+"sent": true
+},
+"1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw": {
+"bal": 41900.58282692,
+"n_tx": 226,
+"sent": true
+},
+"1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": {
+"bal": 34450.99108119,
+"n_tx": 558,
+"sent": true
+},
+"3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb": {
+"bal": 68200.0061489,
+"n_tx": 177,
+"sent": true
+},
+"3MgEAFWu1HKSnZ5ZsC8qf61ZW18xrP5pgd": {
+"bal": 54304.6708284,
+"n_tx": 723,
+"sent": true
+},
+"bc1q4j7fcl8zx5yl56j00nkqez9zf3f6ggqchwzzcs5hjxwqhsgxvavq3qfgpr": {
+"bal": 42737.61941112,
+"n_tx": 3905,
+"sent": true
+},
+"bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97": {
+"bal": 157010.08338303,
+"n_tx": 358,
+"sent": true
+},
+"bc1qjasf9z3h7w3jspkhtgatgpyvvzgpa2wwd2lr0eh5tx44reyn2k7sfc27a4": {
+"bal": 96932.40698012,
+"n_tx": 196,
+"sent": true
+},
+"bc1ql49ydapnjafl5t2cp9zqpjwe6pdgmxy98859v2": {
+"bal": 140849.98559801,
+"n_tx": 660,
+"sent": true
+},
+"bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9": {
+"bal": 24525.17748031,
+"n_tx": 115783,
+"sent": true
+},
+"bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy": {
+"bal": 42677.00018642,
+"n_tx": 383,
+"sent": true
+},
+"bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l": {
+"bal": 21559.41440944,
+"n_tx": 10529,
+"sent": true
+}
+},
 "watch/upbit_vaults_dec10.txt": {
 "bc1q2pkj5vp7dly5pm2rkstf8u5jlwnxgr59mj5cv0": {
 "bal": 18000.00532612,
