@@ -14,6 +14,8 @@ LISTS = [
      'Coinbase says its cold wallets move to one-time keys by Jan 19 2027. A drop to ~0 here means these moved.'),
     ('Largest cold addresses with revealed keys', 'watch/revealed_giants.txt',
      'Single addresses holding thousands of BTC behind public keys. A drop to ~0 means the holder moved off the revealed key.'),
+    ('Top 100 addresses dormant 5+ years (BitInfoCharts list, Dec 13 2026)', 'watch/dormant_top100.txt',
+     'About 935k BTC that has not moved in 5+ years (Mt. Gox hack, seized coins, early miners, unknown). A first spend here is news.'),
     ('Dormant coins that woke up (destinations)', 'watch/dormant_wakeups.txt',
      'Where long-dormant coins went on their first spend. A further move shows whether it was a key migration or a sale.'),
 ]
