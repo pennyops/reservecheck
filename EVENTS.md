@@ -40,3 +40,21 @@ Append-only log written by watch/watch.py when a watched address spends for the 
 - 2026-12-18 12:41 UTC | Largest cold addresses with revealed keys | `bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l` Bitbank cold 2-of-2 (Arkham tag): 21,607.30 -> 21,656.09 BTC
 - 2026-12-18 12:41 UTC | Largest cold addresses with revealed keys | `bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy` Deribit, single key (published list): 41,327.00 -> 0.00 BTC
 - 2026-12-18 12:41 UTC | Top 100 addresses dormant 5+ years (BitInfoCharts list, Dec 13 2026) | `1GR9qNz7zgtaW5HwwVpEJWMnGWhsbsieCG` #12 15,746 BTC: 15,745.56 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qsefydr2r5ysjep7z4zelvz0ulmj29vlvarraqg` : 3,325.84 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qd38acwh6pc44tpuz3me77d8pjtf3qvgmvkqg9z` : 3,303.73 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1q8xmrw58we56y4hegw9q6548ua8a05n9u2cdrqv` : 3,167.99 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qgf263kwygczp5v06umslgpdq9qcswv3ewesxfe` : 2,878.66 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qv4ex9zyhcs385mqzc9whrnhjjmw2xqhhy3dah2` : 2,869.95 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qv7pjljug2y3zvahdu025e4mcq6f5m6cn0w9rt4` : 2,718.87 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1q35mpmu5ueq6g7yz2y7pxyau2xczz5nujqjdfg6` : 2,486.98 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qhhh607cyqc8hza9dzxy2lqtze4md8yzttcuama` : 2,472.47 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qlmqufhte3lc2uypt3f63xv4xlccfkrld2qkkc5` : 2,469.37 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Coinbase cold vaults with revealed keys | `bc1qfm0gdkd483hfhuu78xy3chx0wdll5kqysgu070` : 2,469.35 -> 0.00 BTC
+- 2026-12-19 12:00 UTC | Largest cold addresses with revealed keys | `bc1q4j7fcl8zx5yl56j00nkqez9zf3f6ggqchwzzcs5hjxwqhsgxvavq3qfgpr` Coincheck cold 2-of-2 (explorer tag): 42,794.00 -> 42,815.65 BTC
+- 2026-12-19 12:00 UTC | Largest cold addresses with revealed keys | `1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM` Bithumb cold P2PKH (Arkham tag only): 42,371.44 -> 42,418.51 BTC
+- 2026-12-19 12:00 UTC | Largest cold addresses with revealed keys | `1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7` Binance (PoR list): 41,224.58 -> 41,518.04 BTC
+- 2026-12-19 12:00 UTC | Largest cold addresses with revealed keys | `12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN` Binance (PoR list): 15,770.40 -> 15,778.69 BTC
+- 2026-12-19 12:00 UTC | Largest cold addresses with revealed keys | `bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9` Crypto.com (published list): 24,751.32 -> 25,069.27 BTC
+- 2026-12-19 12:00 UTC | Largest cold addresses with revealed keys | `bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l` Bitbank cold 2-of-2 (Arkham tag): 21,656.09 -> 21,675.47 BTC
+- 2026-12-19 12:00 UTC | Top 100 addresses dormant 5+ years (BitInfoCharts list, Dec 13 2026) | first spend `1L9ipUywwErf9EaKCgLqrkoSM5ab3wrjvh`
+- 2026-12-19 12:00 UTC | Top 100 addresses dormant 5+ years (BitInfoCharts list, Dec 13 2026) | `1L9ipUywwErf9EaKCgLqrkoSM5ab3wrjvh` #82 3,141 BTC: 3,140.57 -> 0.00 BTC
