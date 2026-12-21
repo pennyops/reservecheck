@@ -1,5 +1,5 @@
 import json,urllib.request,time,sys
-W='/workspace/projects/reservecheck/watch_repo_copy/watch/'
+W='watch/'
 def bal(a):
     for i in range(3):
         try:
