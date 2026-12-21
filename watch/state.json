@@ -398,8 +398,8 @@
 "sent": false
 },
 "1LruNZjwamWJXThX2Y8C2d47QqhAkkc5os": {
-"bal": 44000.0881554,
-"n_tx": 128,
+"bal": 44000.08821,
+"n_tx": 129,
 "sent": false
 },
 "1LwBdypLh3WPawK1WUqGZXgs4V8neHHqb7": {
@@ -567,8 +567,8 @@
 },
 "watch/revealed_giants.txt": {
 "12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN": {
-"bal": 15748.61065864,
-"n_tx": 1356,
+"bal": 15754.54185364,
+"n_tx": 1357,
 "sent": true
 },
 "1CY7fykRLWXeSbKB885Kr4KjQxmDdvW923": {
@@ -577,8 +577,8 @@
 "sent": false
 },
 "1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM": {
-"bal": 42432.22751103,
-"n_tx": 1612,
+"bal": 42544.34044541,
+"n_tx": 1633,
 "sent": true
 },
 "1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw": {
@@ -587,8 +587,8 @@
 "sent": true
 },
 "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": {
-"bal": 41518.03512382,
-"n_tx": 591,
+"bal": 41018.03496676,
+"n_tx": 593,
 "sent": true
 },
 "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb": {
@@ -602,8 +602,8 @@
 "sent": true
 },
 "bc1q4j7fcl8zx5yl56j00nkqez9zf3f6ggqchwzzcs5hjxwqhsgxvavq3qfgpr": {
-"bal": 42815.64852624,
-"n_tx": 3933,
+"bal": 42793.52519347,
+"n_tx": 3937,
 "sent": true
 },
 "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97": {
@@ -622,8 +622,8 @@
 "sent": true
 },
 "bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9": {
-"bal": 25314.19427617,
-"n_tx": 116250,
+"bal": 25251.230621,
+"n_tx": 116329,
 "sent": true
 },
 "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy": {
@@ -632,8 +632,8 @@
 "sent": true
 },
 "bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l": {
-"bal": 21702.56357213,
-"n_tx": 10605,
+"bal": 21654.96174724,
+"n_tx": 10618,
 "sent": true
 }
 },
@@ -664,8 +664,8 @@
 "sent": false
 },
 "bc1qjv56wjwr40tjy87q04zjywkh4lzykd2rze7k29": {
-"bal": 6000.0001,
-"n_tx": 2,
+"bal": 6000.00011,
+"n_tx": 3,
 "sent": false
 },
 "bc1qkwf94mh6x69qm5zms35f8m4ydh04eqlf3yqpj8": {
