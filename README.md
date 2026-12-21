@@ -2,7 +2,7 @@
 
 Give it a list of Bitcoin addresses (a custodian's published reserve, an ETF's vaults, a treasury company's wallet list). It tells you how much of the balance sits behind keys that are already public on chain.
 
-**Live watch:** [STATUS.md](STATUS.md) is refreshed daily by a GitHub Action. It tracks WBTC's 108 new vaults (first spend = scripts revealed), the Upbit Dec 10 vaults, and Coinbase's revealed-key cold vaults (due to move by Jan 19).
+**Live watch:** [STATUS.md](STATUS.md) is refreshed daily by a GitHub Action. It tracks WBTC's 108 new vaults (first spend = scripts revealed), the Upbit Dec 10 vaults, and Coinbase's revealed-key cold vaults (said to move by Jan 19; they moved Dec 17-18, see below).
 
     python3 reservecheck.py addresses.txt "Name" > report.md
 
@@ -28,7 +28,7 @@ Re-checked as lists and claims change. BTC at revealed keys = balance at address
 | OKX PoR (legacy) | Nov 1 2026 file, re-checked Dec 12 2026 | 72,101 | 100% | keys revealed by signed PoR messages; all 16 addresses still hold exactly the same balances on Dec 12 (15 have never spent), so nothing has moved since the quantum news |
 | Twenty One | Dec 11 2026 | 44,034 | 0.2% | the ~88 BTC it said on Dec 3 was being moved had not moved yet |
 | River | Dec 11 2026 | 33,384 | 1.6% | cold storage hidden; 2 hot wallets send change to themselves |
-| Deribit (DefiLlama's list from its PoR post) | Dec 13 2026 | 44,407 | 100% | one single-key P2WPKH wallet, bc1qws342r.., sends change back to itself (11/11). Still being topped up after the quantum news: after a 400 BTC spend at block 979,518 (40,677 left) it received +1,000 BTC at block 979,664 and +1,000 BTC at block 979,958 (Dec 13), both from bc1qnecufhyx..; now 42,677 BTC on the same revealed key, 383 txs ([output](sample_deribit.md)) |
+| Deribit (DefiLlama's list from its PoR post) | Dec 13 2026, updated Dec 21 | 44,407 | 100% on Dec 13, ~0% at that wallet now | MOVED Dec 17-18: bc1qws342r.. sent 41,327 BTC out in block 980,556 (40,887 BTC to fresh bc1qyur7y9.., 440 to its funding wallet bc1qnecufhyx..); block 980,695 moved 40,457 BTC on to never-spent bc1q4mnmkt6l.. (430 more to bc1qnecufhyx..). Before that: one single-key P2WPKH wallet, bc1qws342r.., sends change back to itself (11/11). Still being topped up after the quantum news: after a 400 BTC spend at block 979,518 (40,677 left) it received +1,000 BTC at block 979,664 and +1,000 BTC at block 979,958 (Dec 13), both from bc1qnecufhyx..; now 42,677 BTC on the same revealed key, 383 txs ([output](sample_deribit.md)) |
 | Crypto.com (DefiLlama's list) | Dec 11 2026 | 24,306 | 100% | 24,304 BTC on one single-key P2WPKH address, bc1qr4dl5wa7.., after 110,342 spends ([output](sample_cryptocom.md)) |
 | Gate (DefiLlama's list, added Oct 22 2026) | Dec 11 2026 | 23,916 | 100% | 13,844 BTC on one P2PKH key, 162bzZT2.. (915 spends, change back to itself 6/6); 5,285 BTC on a 2-of-3 that also pays change to itself; 124 of 133 recent spends across the set do ([output](sample_gate.md)) |
 | MEXC (DefiLlama's list) | Dec 11 2026 | 15,161 | 100% | 5,531 BTC on single-key bc1qrlsks7.. (change back to itself 25/25) and 5,408 BTC on P2PKH 13uZyaPb..; 6 keys reused across address types ([output](sample_mexc.md)) |
@@ -46,6 +46,7 @@ Want a holder added, or a re-check? Open an issue.
 Net flow at the largest revealed-key addresses of each published list, block 978,300 (Dec 1) to 979,960 (Dec 13). Script: [scoreboard.py](scoreboard.py), data: [examples/scoreboard_dec13.json](examples/scoreboard_dec13.json).
 
 - Moved off revealed keys: WBTC (115,453 BTC to 92 never-spent P2WSH, Dec 12), Upbit (1Ay8.. drain Dec 10), Binance (3M219.. and bc1qa3zz.. emptied).
+- Update Dec 21: Coinbase moved all 11 watched revealed-key cold vaults (28,763 BTC) 1:1 to 11 fresh single-key P2WPKH addresses: one on Dec 17 (block 980,527, 600 BTC), ten on Dec 18 (block 980,704), a month before its stated Jan 19 deadline. Deribit (owned by Coinbase since 2025) emptied bc1qws342r.. on Dec 17-18 (above). Both sweeps include a tiny input from, and pay a dust output back to, the same busy address 3J7cUjBZ.. (155k txs), so they look like the same custody stack. Binance's 1Pzaqw98.. still holds 41,018 BTC (502 spends) on Dec 21.
 - Still adding to revealed keys: Binance 1Pzaqw98.. +27,372 BTC and 12VuUfQH.. +3,096; Deribit bc1qws342r.. +3,200; Gate 162bzZT2.. +2,748; Bybit's three ~9,000 BTC cold wallets +1,100 together; HTX 143gLvWY.. +259.
 - No change: OKX signed-PoR addresses, MEXC, Bitfinex cold (157,010 BTC), BITB vaults.
 
