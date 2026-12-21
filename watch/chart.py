@@ -32,7 +32,7 @@ o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox=
 for i, (n, b0, b1) in enumerate(rows):
     y = top + i * LH
     gone = b0 > 0 and b1 < 0.05 * b0
-    o.append(f'<text x="24" y="{y+19}" font-size="13" fill="#111">{escape(n[:44])}</text>')
+    o.append(f'<text x="24" y="{y+19}" font-size="13" fill="#111">{escape(n if len(n) <= 42 else n[:40] + chr(8230))}</text>')
     o.append(f'<rect x="{left}" y="{y+2}" width="{b0*sc:.1f}" height="10" fill="#c8c8c8"/>')
     o.append(f'<rect x="{left}" y="{y+14}" width="{max(b1*sc,2):.1f}" height="14" fill="{"#2e9e5b" if gone else "#e07b20"}"/>')
     d = b1 - b0
