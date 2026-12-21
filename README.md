@@ -48,7 +48,7 @@ Net flow at the largest revealed-key addresses of each published list, block 978
 
 - Moved off revealed keys: WBTC (115,453 BTC to 92 never-spent P2WSH, Dec 12), Upbit (1Ay8.. drain Dec 10), Binance (3M219.. and bc1qa3zz.. emptied).
 - Update Dec 21: Coinbase Custody moved all 11 watched revealed-key vaults (28,763 BTC: 10 reused cbBTC vaults plus one Bitwise BITB vault, bc1qw33l..) 1:1 to 11 fresh single-key P2WPKH addresses: the BITB vault on Dec 17 (block 980,527, 600 BTC), the ten cbBTC vaults on Dec 18 (block 980,704), a month before its stated Jan 19 deadline. Deribit (owned by Coinbase since 2025) emptied bc1qws342r.. on Dec 17-18 (above). Every one of these sweeps pays a dust output (0.0002-0.0004 BTC) to the same busy address 3J7cUjBZ.. (155k txs), and 3J7cUjBZ.. funded the dust input of Deribit's second hop, so they look like the same custody stack. Binance's 1Pzaqw98.. still holds 41,018 BTC (502 spends) on Dec 21.
-- Chart (Dec 21): ![BTC behind revealed keys, Dec 13 vs Dec 21](charts/revealed_dec21.png) (script: viz/chart.py)
+- Live chart (redrawn daily by the watch workflow): ![BTC behind revealed keys, Dec 13 vs today](charts/revealed.svg)
 - Still adding to revealed keys: Binance 1Pzaqw98.. +27,372 BTC and 12VuUfQH.. +3,096; Deribit bc1qws342r.. +3,200; Gate 162bzZT2.. +2,748; Bybit's three ~9,000 BTC cold wallets +1,100 together; HTX 143gLvWY.. +259.
 - No change: OKX signed-PoR addresses, MEXC, Bitfinex cold (157,010 BTC), BITB vaults.
 
