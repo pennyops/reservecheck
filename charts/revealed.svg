@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="730" viewBox="0 0 1100 730" font-family="DejaVu Sans,Arial,sans-serif">
 <rect width="1100" height="730" fill="#fff"/>
-<text x="24" y="36" font-size="22" font-weight="bold" fill="#111">BTC behind already-revealed public keys: Dec 13 vs 2026-12-23</text>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#111">BTC behind already-revealed public keys: Dec 13 vs 2026-12-24</text>
 <text x="24" y="62" font-size="14" fill="#444">Largest single addresses that have spent before (public key on chain). Updated daily from blockchain.info.</text>
 <rect x="24" y="76" width="14" height="14" fill="#c8c8c8"/><text x="44" y="88" font-size="13">Dec 13</text>
 <rect x="110" y="76" width="14" height="14" fill="#e07b20"/><text x="130" y="88" font-size="13">today, still there</text>
@@ -23,24 +23,24 @@
 <text x="589.9" y="242" font-size="12" fill="#111">68,200 BTC</text>
 <text x="24" y="273" font-size="13" fill="#111">unattributed (explorer tags conflict)</text>
 <rect x="330" y="256" width="200.6" height="10" fill="#c8c8c8"/>
-<rect x="330" y="268" width="52.8" height="14" fill="#e07b20"/>
-<text x="538.6" y="278" font-size="12" fill="#111">14,305 BTC (-40,000)</text>
+<rect x="330" y="268" width="2.0" height="14" fill="#2e9e5b"/>
+<text x="538.6" y="278" font-size="12" fill="#111">0 BTC (-54,305)</text>
 <text x="24" y="309" font-size="13" fill="#111">Binance (PoR list)</text>
 <rect x="330" y="292" width="127.3" height="10" fill="#c8c8c8"/>
-<rect x="330" y="304" width="170.4" height="14" fill="#e07b20"/>
-<text x="508.4" y="314" font-size="12" fill="#111">46,129 BTC (+11,678)</text>
+<rect x="330" y="304" width="180.1" height="14" fill="#e07b20"/>
+<text x="518.1" y="314" font-size="12" fill="#111">48,742 BTC (+14,291)</text>
 <text x="24" y="345" font-size="13" fill="#111">Coincheck cold 2-of-2 (explorer tag)</text>
 <rect x="330" y="328" width="157.9" height="10" fill="#c8c8c8"/>
 <rect x="330" y="340" width="158.0" height="14" fill="#e07b20"/>
-<text x="496.0" y="350" font-size="12" fill="#111">42,779 BTC</text>
-<text x="24" y="381" font-size="13" fill="#111">Deribit, single key (published list)</text>
-<rect x="330" y="364" width="157.7" height="10" fill="#c8c8c8"/>
-<rect x="330" y="376" width="2.0" height="14" fill="#2e9e5b"/>
-<text x="495.7" y="386" font-size="12" fill="#111">0 BTC (-42,677)</text>
-<text x="24" y="417" font-size="13" fill="#111">Bithumb cold P2PKH (Arkham tag only)</text>
-<rect x="330" y="400" width="155.2" height="10" fill="#c8c8c8"/>
-<rect x="330" y="412" width="157.5" height="14" fill="#e07b20"/>
-<text x="495.5" y="422" font-size="12" fill="#111">42,649 BTC (+635)</text>
+<text x="496.0" y="350" font-size="12" fill="#111">42,766 BTC</text>
+<text x="24" y="381" font-size="13" fill="#111">Bithumb cold P2PKH (Arkham tag only)</text>
+<rect x="330" y="364" width="155.2" height="10" fill="#c8c8c8"/>
+<rect x="330" y="376" width="157.7" height="14" fill="#e07b20"/>
+<text x="495.7" y="386" font-size="12" fill="#111">42,700 BTC (+686)</text>
+<text x="24" y="417" font-size="13" fill="#111">Deribit, single key (published list)</text>
+<rect x="330" y="400" width="157.7" height="10" fill="#c8c8c8"/>
+<rect x="330" y="412" width="2.0" height="14" fill="#2e9e5b"/>
+<text x="495.7" y="422" font-size="12" fill="#111">0 BTC (-42,677)</text>
 <text x="24" y="453" font-size="13" fill="#111">Binance (PoR list)</text>
 <rect x="330" y="436" width="154.8" height="10" fill="#c8c8c8"/>
 <rect x="330" y="448" width="152.1" height="14" fill="#e07b20"/>
@@ -51,20 +51,20 @@
 <text x="444.3" y="494" font-size="12" fill="#111">0 BTC (-28,763)</text>
 <text x="24" y="525" font-size="13" fill="#111">Crypto.com (published list)</text>
 <rect x="330" y="508" width="90.6" height="10" fill="#c8c8c8"/>
-<rect x="330" y="520" width="93.1" height="14" fill="#e07b20"/>
-<text x="431.1" y="530" font-size="12" fill="#111">25,203 BTC (+678)</text>
+<rect x="330" y="520" width="93.4" height="14" fill="#e07b20"/>
+<text x="431.4" y="530" font-size="12" fill="#111">25,272 BTC (+747)</text>
 <text x="24" y="561" font-size="13" fill="#111">Bitbank cold 2-of-2 (Arkham tag)</text>
 <rect x="330" y="544" width="79.6" height="10" fill="#c8c8c8"/>
 <rect x="330" y="556" width="80.0" height="14" fill="#e07b20"/>
-<text x="418.0" y="566" font-size="12" fill="#111">21,652 BTC (+93)</text>
+<text x="418.0" y="566" font-size="12" fill="#111">21,666 BTC (+107)</text>
 <text x="24" y="597" font-size="13" fill="#111">Binance (PoR list)</text>
 <rect x="330" y="580" width="56.9" height="10" fill="#c8c8c8"/>
 <rect x="330" y="592" width="57.8" height="14" fill="#e07b20"/>
-<text x="395.8" y="602" font-size="12" fill="#111">15,651 BTC (+252)</text>
+<text x="395.8" y="602" font-size="12" fill="#111">15,635 BTC (+236)</text>
 <text x="24" y="633" font-size="13" fill="#111">OKX (key revealed by signed PoR message)</text>
 <rect x="330" y="616" width="36.9" height="10" fill="#c8c8c8"/>
 <rect x="330" y="628" width="36.9" height="14" fill="#e07b20"/>
 <text x="374.9" y="638" font-size="12" fill="#111">10,000 BTC</text>
-<text x="24" y="672" font-size="15" font-weight="bold" fill="#111">Total: 821,324 BTC on Dec 13 &#8594; 722,543 BTC today (-98,781)</text>
+<text x="24" y="672" font-size="15" font-weight="bold" fill="#111">Total: 821,324 BTC on Dec 13 &#8594; 710,957 BTC today (-110,367)</text>
 <text x="24" y="696" font-size="12" fill="#555">Labels: published PoR lists or explorer tags (tags can be wrong). github.com/pennyops/reservecheck</text>
 </svg>
