@@ -111,3 +111,9 @@ Append-only log written by watch/watch.py when a watched address spends for the 
 - 2026-12-28 16:34 UTC | Largest cold addresses with revealed keys | `12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN` Binance (PoR list): 15,459.73 -> 15,311.06 BTC
 - 2026-12-28 16:34 UTC | Largest cold addresses with revealed keys | `bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9` Crypto.com (published list): 25,734.58 -> 25,676.30 BTC
 - 2026-12-28 16:34 UTC | Largest cold addresses with revealed keys | `bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l` Bitbank cold 2-of-2 (Arkham tag): 21,748.99 -> 21,666.80 BTC
+- 2026-12-29 14:58 UTC | Largest cold addresses with revealed keys | `bc1q4j7fcl8zx5yl56j00nkqez9zf3f6ggqchwzzcs5hjxwqhsgxvavq3qfgpr` Coincheck cold 2-of-2 (explorer tag): 42,760.84 -> 42,770.35 BTC
+- 2026-12-29 14:58 UTC | Largest cold addresses with revealed keys | `1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM` Bithumb cold P2PKH (Arkham tag only): 42,832.31 -> 42,875.88 BTC
+- 2026-12-29 14:58 UTC | Largest cold addresses with revealed keys | `1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7` Binance (PoR list): 48,236.61 -> 47,604.00 BTC
+- 2026-12-29 14:58 UTC | Largest cold addresses with revealed keys | `12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN` Binance (PoR list): 15,311.06 -> 15,296.27 BTC
+- 2026-12-29 14:58 UTC | Largest cold addresses with revealed keys | `bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9` Crypto.com (published list): 25,676.30 -> 25,345.29 BTC
+- 2026-12-29 14:58 UTC | Largest cold addresses with revealed keys | `bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l` Bitbank cold 2-of-2 (Arkham tag): 21,666.80 -> 21,677.74 BTC
