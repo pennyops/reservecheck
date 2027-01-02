@@ -1,6 +1,6 @@
 # Custody watch
 
-Last run: 2027-01-01 14:56 UTC. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).
+Last run: 2027-01-02 13:39 UTC. Updated daily by `.github/workflows/watch.yml` (public chain data, blockchain.info).
 
 ## WBTC proof-of-reserve (108 P2WSH, live API list Dec 13 2026)
 
@@ -37,16 +37,15 @@ Coinbase says its cold wallets move to one-time keys by Jan 19 2027. A drop to ~
 Single addresses holding thousands of BTC behind public keys. A drop to ~0 means the holder moved off the revealed key.
 
 - Addresses: 14
-- Balance: 708,563.54 BTC
+- Balance: 709,990.03 BTC
 - Ever spent from (script revealed): 13 of 14
 - First spends since last run: 0
-- Balance changes of 1 BTC or more since last run: 6
-  - `bc1q4j7fcl8zx5yl56j00nkqez9zf3f6ggqchwzzcs5hjxwqhsgxvavq3qfgpr`: 42,766.38 -> 42,771.69
-  - `1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM`: 42,934.30 -> 43,005.69
-  - `1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7`: 45,310.75 -> 46,986.48
-  - `12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN`: 15,279.78 -> 15,273.30
-  - `bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9`: 24,908.96 -> 24,634.87
-  - `bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l`: 21,671.12 -> 21,715.44
+- Balance changes of 1 BTC or more since last run: 5
+  - `1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM`: 43,005.69 -> 43,138.59
+  - `1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7`: 46,986.48 -> 48,304.78
+  - `12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN`: 15,273.30 -> 15,341.27
+  - `bc1qr4dl5wa7kl8yu792dceg9z5knl2gkn220lk7a9`: 24,634.87 -> 24,511.14
+  - `bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l`: 21,715.44 -> 21,746.49
 
 | Address | Label | BTC | Change since last run |
 |---|---|---:|---:|
@@ -54,13 +53,13 @@ Single addresses holding thousands of BTC behind public keys. A drop to ~0 means
 | `bc1ql49yda..59v2` | Robinhood cold, single key (BitInfoCharts tag) | 140,850 | +0 |
 | `bc1qjasf9z..27a4` | Tether reserve (published) | 96,932 | +0 |
 | `3LYJfcfHPX..zexb` | unlabeled 68k BTC | 68,200 | +0 |
-| `1Pzaqw98Pe..NrE7` | Binance (PoR list) | 46,986 | +1,676 |
-| `1EoGpcfUVY..PJFM` | Bithumb cold P2PKH (Arkham tag only) | 43,006 | +71 |
-| `bc1q4j7fcl..fgpr` | Coincheck cold 2-of-2 (explorer tag) | 42,772 | +5 |
+| `1Pzaqw98Pe..NrE7` | Binance (PoR list) | 48,305 | +1,318 |
+| `1EoGpcfUVY..PJFM` | Bithumb cold P2PKH (Arkham tag only) | 43,139 | +133 |
+| `bc1q4j7fcl..fgpr` | Coincheck cold 2-of-2 (explorer tag) | 42,772 | +0 |
 | `1PJiGp2yDL..XEiw` | Binance (PoR list) | 41,184 | +0 |
-| `bc1qr4dl5w..k7a9` | Crypto.com (published list) | 24,635 | -274 |
-| `bc1qx2x5cq..pd9l` | Bitbank cold 2-of-2 (Arkham tag) | 21,715 | +44 |
-| `12VuUfQHTG..GEzN` | Binance (PoR list) | 15,273 | -6 |
+| `bc1qr4dl5w..k7a9` | Crypto.com (published list) | 24,511 | -124 |
+| `bc1qx2x5cq..pd9l` | Bitbank cold 2-of-2 (Arkham tag) | 21,746 | +31 |
+| `12VuUfQHTG..GEzN` | Binance (PoR list) | 15,341 | +68 |
 | `1CY7fykRLW..W923` | OKX (key revealed by signed PoR message) | 10,000 | +0 |
 | `3MgEAFWu1H..5pgd` | unattributed (explorer tags conflict) | 0 | +0 |
 | `bc1qws342r..cufy` | Deribit, single key (published list) | 0 | +0 |
